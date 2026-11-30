@@ -2,6 +2,8 @@
 title: 2027 PhD SWE Intern 过经及 TL
 description: Google 2027 PhD SWE Intern VO + Team Match 面试经验
 outline: deep
+createdDate: 2026-11-30
+lastUpdated: 2026-11-30
 ---
 # Google 2027 PhD SWE Intern VO + Team Match 面试经验
 
