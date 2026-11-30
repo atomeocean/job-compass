@@ -2,6 +2,8 @@
 title: TikTok 电面
 description: TikTok Software Engineer 电面 Coding 试题
 outline: deep
+createdDate: 2026-11-30
+lastUpdated: 2026-11-30
 ---
 # TikTok Software Engineer 电面面试经验
 
