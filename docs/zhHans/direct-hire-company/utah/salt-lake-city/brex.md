@@ -1,7 +1,8 @@
 ---
 title: Brex
+createdDate: 2026-12-01
+lastUpdated: 2026-12-01
 ---
-
 # Brex Inc.
 
 ## 公司信息
