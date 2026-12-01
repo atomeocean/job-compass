@@ -1,0 +1,34 @@
+{
+  "companyInfo": {
+    "companyName": "Brex Inc.",
+    "location": {
+      "addressLine1": "650 South 500 West",
+      "addressLine2": "Suite 300",
+      "county": "Salt Lake County",
+      "cityOrTown": "Salt Lake City",
+      "state": "UT",
+      "zipCode": "84101"
+    },
+    "contact": {
+      "phone": "",
+      "email": "",
+      "website": "https://www.brex.com",
+      "linkedin": "https://www.linkedin.com/company/brex"
+    },
+    "industry": ["金融科技", "企业支出管理", "企业信用卡", "SaaS"],
+    "foundedYear": "2017",
+    "description": "Brex 是一家面向企业的金融科技公司，由 Henrique Dubugras 和 Pedro Franceschi 于 2017 年在 Y Combinator 期间创立，最初为初创公司提供无需个人担保的企业信用卡，后扩展为集企业卡、费用管理、差旅、付款和企业账户于一体的支出管理平台，并用 AI agent 自动化报销审核等财务流程。官网称有 35,000 多家企业客户。2021 年起 Brex 不再设实体总部、以远程办公为主，官网法律条款中公布的公司地址在 Salt Lake City。2026 年 1 月 Capital One 宣布以约 51.5 亿美元（现金加股票）收购 Brex，交易于 2026 年 4 月 7 日完成，Brex 成为 Capital One 旗下子公司，Pedro Franceschi 继续担任 CEO。",
+    "mainProductsOrServices": [
+      "企业信用卡（Corporate Cards）",
+      "费用管理（Expense Management）",
+      "差旅管理（Travel）",
+      "账单支付（Bill Pay）",
+      "企业账户与资金管理（Business Account / Treasury）",
+      "会计自动化（Accounting Automation）"
+    ],
+    "companySize": "约 1,100 – 1,700 名员工"
+  },
+  "metadata": {
+    "lastUpdated": "2026-12-01"
+  }
+}
