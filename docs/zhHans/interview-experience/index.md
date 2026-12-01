@@ -1,7 +1,7 @@
 ---
 title: 面试经验
 createdDate: 2025-08-05
-lastUpdated: 2026-11-25
+lastUpdated: 2026-11-30
 layout: page
 sidebar: false
 ---
@@ -16,8 +16,8 @@ const interviewItems = [
   {"title": "LinkedIn", "description": "LinkedIn 面试经验分享", "href": "./linkedin/index.md", "articleCount": 4, "lastUpdated": "2026-11-16", "createdDate": "2026-10-01"},
   {"title": "Robinhood", "description": "SDE 电面与 VO 面经", "href": "./robinhood/index.md", "articleCount": 5, "lastUpdated": "2026-11-05", "createdDate": "2026-09-02"},
   {"title": "eBay", "description": "eBay SDE 面试经验分享", "href": "./ebay/index.md", "articleCount": 1, "lastUpdated": "2026-08-18", "createdDate": "2026-08-18"},
-  {"title": "Amazon", "description": "SDE OA / VO / Onsite 面经", "href": "./amazon/index.md", "articleCount": 25, "lastUpdated": "2026-11-18", "createdDate": "2025-10-21"},
-  {"title": "Google", "description": "L4 SWE 电面与 Onsite 面经", "href": "./google/index.md", "articleCount": 21, "lastUpdated": "2026-11-16", "createdDate": "2025-10-22"},
+  {"title": "Amazon", "description": "SDE OA / VO / Onsite 面经", "href": "./amazon/index.md", "articleCount": 26, "lastUpdated": "2026-11-25", "createdDate": "2025-10-21"},
+  {"title": "Google", "description": "Google 面试经验分享", "href": "./google/index.md", "articleCount": 22, "lastUpdated": "2026-11-30", "createdDate": "2025-10-22"},
   {"title": "Snowflake", "description": "SWE 技术电面经验", "href": "./snowflake/index.md", "articleCount": 3, "lastUpdated": "2026-07-08", "createdDate": "2025-10-22"},
   {"title": "Netflix", "description": "HR Screening 与技术面", "href": "./netflix/index.md", "articleCount": 3, "lastUpdated": "2026-07-08", "createdDate": "2026-05-29"},
   {"title": "Notion", "description": "Notion 面试经验分享", "href": "./notion/index.md", "articleCount": 1, "lastUpdated": "2026-07-08", "createdDate": "2026-06-05"},
@@ -26,7 +26,7 @@ const interviewItems = [
   {"title": "Bloomberg", "description": "Bloomberg 面试经验分享", "href": "./bloomberg/index.md", "articleCount": 5, "lastUpdated": "2026-11-24", "createdDate": "2025-11-21"},
   {"title": "Oracle", "description": "Oracle 面试经验分享", "href": "./oracle/index.md", "articleCount": 4, "lastUpdated": "2026-11-18", "createdDate": "2026-06-09"},
   {"title": "Uber", "description": "Uber 面试经验分享", "href": "./uber/index.md", "articleCount": 12, "lastUpdated": "2026-10-21", "createdDate": "2025-11-21"},
-  {"title": "TikTok", "description": "TikTok 面试经验分享", "href": "./tiktok/index.md", "articleCount": 7, "lastUpdated": "2026-11-13", "createdDate": "2025-09-26"},
+  {"title": "TikTok", "description": "TikTok 面试经验分享", "href": "./tiktok/index.md", "articleCount": 8, "lastUpdated": "2026-11-30", "createdDate": "2025-09-26"},
   {"title": "Nvidia", "description": "Nvidia 面试经验分享", "href": "./nvidia/index.md", "articleCount": 3, "lastUpdated": "2026-11-10", "createdDate": "2025-10-22"},
   {"title": "Microsoft", "description": "Microsoft 面试经验分享", "href": "./microsoft/index.md", "articleCount": 6, "lastUpdated": "2026-11-16", "createdDate": "2026-05-28"},
   {"title": "ByteDance", "description": "SDE NG 多轮面经", "href": "./bytedance/index.md", "articleCount": 4, "lastUpdated": "2026-05-27", "createdDate": "2025-08-27"},
