@@ -11,7 +11,7 @@ relatedArticles:
   - title: Claude Code 官方文档
     href: https://docs.claude.com/en/docs/claude-code/overview
 createdDate: 2026-10-09
-lastUpdated: 2026-10-09
+lastUpdated: 2026-11-25
 ---
 # 使用 Claude Code 贡献
 
@@ -19,11 +19,11 @@ lastUpdated: 2026-10-09
 
 ## 项目指引文件
 
-Claude Code 会自动读取仓库里的 `CLAUDE.md`，按其中的规范工作，不需要你额外说明：
+Claude Code 会自动读取仓库里的 `CLAUDE.md`，按其中的规范工作，不需要你额外说明。根目录的 `CLAUDE.md` 只有一行，用来导入 `AGENTS.md`，项目规范写在 `AGENTS.md` 里，其他编码工具（Codex、Gemini CLI 等）读的也是这一份：
 
 | 文件 | 内容 |
 |---|---|
-| `CLAUDE.md` | 项目总览、目录结构、不能手改的文件、Markdown 写作规范 |
+| `AGENTS.md` | 项目总览、目录结构、不能手改的文件、Markdown 写作规范 |
 | `docs/zhHans/job-postings/CLAUDE.md` 等 | 各内容目录的文件结构和 JSON 格式约定 |
 | `docs/.vitepress/theme/CLAUDE.md` | 主题代码的注意事项 |
 | `scripts/CLAUDE.md` | Python 脚本的运行方式和用途 |
@@ -39,6 +39,8 @@ Claude Code 会自动读取仓库里的 `CLAUDE.md`，按其中的规范工作�
 | `web-source-to-article` | 把小红书、一亩三分地等外部链接整理成文章，并注明来源 |
 | `web-source-to-interview` | 把外部链接里的面经整理成面经页面和对应的 JSON |
 | `organize-interview-exp` | 把粘贴的面经全文原样整理成面经页面 |
+| `interview-comments` | 把原帖评论区收录进已有面经的 JSON（上面两个 skill 结束时会询问是否执行） |
+| `organize-interview-submission` | 把面经投稿 issue 整理成面经页面，以投稿人署名提交并开 PR（维护者使用） |
 | `translate-to-en` | 为中文页面生成 `docs/en/` 下的英文版本 |
 | `gen-description` | 生成或更新页面 frontmatter 里的 `description` |
 | `related-articles-frontmatter` | 把文末的「相关文章」列表转成 frontmatter 里的 `relatedArticles` |

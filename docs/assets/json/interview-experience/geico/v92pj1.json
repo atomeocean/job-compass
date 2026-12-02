@@ -1,5 +1,5 @@
 {
-  "company": "GEICO",
+  "company": "geico",
   "sourceType": "repost",
   "source": {
     "site": "一亩三分地",
@@ -23,7 +23,7 @@
   },
   "interview": {
     "date": "",
-    "result": "passed",
+    "result": "pass",
     "rounds": [
       {
         "roundType": "technical",

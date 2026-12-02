@@ -8,7 +8,7 @@
         "jobType": "full-time"
     },
     "applicationSource": {
-        "channel": "LinkedIn HR主动联系",
+        "channel": "recruiter",
         "referralDetails": "HR在LinkedIn主动reach out"
     },
     "candidate": {
@@ -17,8 +17,8 @@
         "yearsOfExperience": 4
     },
     "interview": {
-        "date": "2025年",
-        "result": "未通过",
+        "date": "2025",
+        "result": "rejected",
         "rounds": [
             {
                 "roundType": "phone-screen",

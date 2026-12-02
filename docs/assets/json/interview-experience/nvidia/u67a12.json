@@ -1,5 +1,5 @@
 {
-  "company": "NVIDIA",
+  "company": "nvidia",
   "sourceType": "repost",
   "source": {
     "site": "小红书",
@@ -10,10 +10,10 @@
     "jobPostUrl": "https://www.nvidia.com/en-us/about-nvidia/careers/",
     "title": "Software Engineer",
     "level": "new-grad",
-    "jobType": "software engineer"
+    "jobType": ""
   },
   "applicationSource": {
-    "channel": "online application",
+    "channel": "direct-apply",
     "referralDetails": "Not specified"
   },
   "candidate": {
@@ -22,9 +22,10 @@
     "yearsOfExperience": 0
   },
   "interview": {
-    "date": "recent",
-    "roundType": "technical phone screen",
-    "rate": 3,
-    "result": "pass"
+    "date": "",
+    "result": "pass",
+    "rounds": [
+      { "roundType": "phone-screen", "rate": 3 }
+    ]
   }
 }

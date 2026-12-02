@@ -13,7 +13,7 @@
     "jobType": "full-time"
   },
   "applicationSource": {
-    "channel": "网上海投",
+    "channel": "direct-apply",
     "referralDetails": ""
   },
   "candidate": {
@@ -23,7 +23,7 @@
   },
   "interview": {
     "date": "",
-    "result": "positive",
+    "result": "pass",
     "rounds": [
       {
         "roundType": "technical",

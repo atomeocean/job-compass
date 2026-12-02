@@ -1,5 +1,5 @@
 {
-  "company": "Amazon",
+  "company": "amazon",
   "sourceType": "repost",
   "source": {
     "site": "RedNote",
@@ -9,11 +9,11 @@
   "position": {
     "jobPostUrl": null,
     "title": "Business Analyst",
-    "level": null,
+    "level": "",
     "jobType": "full-time"
   },
   "applicationSource": {
-    "channel": "online-application",
+    "channel": "direct-apply",
     "referralDetails": ""
   },
   "candidate": {

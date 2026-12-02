@@ -1,7 +1,3 @@
----
-createdDate: 2026-09-02
-lastUpdated: 2026-11-12
----
 # CLAUDE.md — VitePress theme
 
 Custom theme code: Vue 3 + `<script setup lang="ts">`, Element Plus, and a handful of
@@ -14,13 +10,14 @@ file is about the code.
 theme/
   index.ts        theme entry: global component registration, Element Plus, layout slots
   components/     26 components (+ components/siteStatistic/, components/interview/,
-                  components/home/ for / and /en/); new ones go in a category subfolder, not here
+                  components/home/ for / and /en/); new ones go in a category subfolder, not here.
+                  interview/InterviewComments.vue renders a 面经's `comments` inside InterviewDocFooter
   composables/    useContributors.ts, useInterviewData.ts, useBusuanzi.ts
   types/          shared TS interfaces; interviewSchema.ts is the Zod schema for 面经 JSON
   utils/          pure helpers (companyMatch.ts, contributors.ts, interviewData.ts,
                   interviewFormat.ts, referenceSource.ts, team.ts, util.ts)
-  constants/      aiContributors.ts, logbookAuthors.ts, teamMembers.ts, companyNames.ts,
-                  footerLinks.ts, interviewEnums.ts
+  constants/      aiContributors.ts, communityContributors.ts, logbookAuthors.ts,
+                  teamMembers.ts, companyNames.ts, footerLinks.ts, interviewEnums.ts
   data/           siteStats.data.ts — build-time data loader for both homepages
   style/          brand-colors.css — Atomeocean blues (--ao-blue-*), mirrored from logbook
 ```
@@ -28,10 +25,16 @@ theme/
 ## Author bar (`ContributorWrapper`)
 
 The author bar merges frontmatter authors with git commit authors, then matches each one to a
-profile in `docs/_data/contributors.ts` plus [constants/aiContributors.ts](constants/aiContributors.ts).
+profile in `docs/_data/contributors.ts` plus
+[constants/communityContributors.ts](constants/communityContributors.ts) and
+[constants/aiContributors.ts](constants/aiContributors.ts).
 The plugin uses the same list as `mapAuthors` in [config.ts](../config.ts). Claude co-authors
 are merged into a single "Claude" author by the `noreply@anthropic.com` email. A page with
 `contributors: false` in its frontmatter shows no bar.
+
+`docs/_data/contributors.ts` is the team list, synced by CI. A non-team contributor who is not
+in any list gets a gravatar looked up by git email, which is usually the default avatar. To give
+them their GitHub avatar and profile link, add one line to `communityContributors.ts`.
 
 Author pages live on **logbook**, not here. If a contributor's GitHub username is listed in
 [constants/logbookAuthors.ts](constants/logbookAuthors.ts), their avatar and name link to
@@ -72,7 +75,20 @@ through `@ao-` aliases, and must not use TS `enum` or import anything Vite-speci
 Global registration happens in [index.ts](index.ts) via `app.component(...)` inside
 `enhanceApp`, and is for components used across many kinds of pages. A component that serves one
 kind of page is imported in that page's `<script setup>` instead, so it stays out of the theme
-bundle: `ZhHome` / `EnHome` on the homepages, `CompanyInterviewList` on company pages.
+bundle: `ZhHome` / `EnHome` on the homepages, `CompanyInterviewList` on company pages,
+`ImageWrapper`, `VideoLinks`, `DirectoryTree`, `JobRecruiterInformation` and
+`InterviewExperienceList` on the few pages that use them. A new page that uses one of these
+needs the import too, or the tag renders as an unknown element (nothing on the page, no build
+error):
+
+```markdown
+<script setup>
+import ImageWrapper from '@ao-components/ImageWrapper.vue'
+</script>
+```
+
+`StaffingCompanyInformation`, `StaffingCompanyRecruiterTable`, `TimelineComponent` and
+`siteStatistic/SiteViewStatistic` are not registered and no page uses them.
 
 These components are wired through layout slots instead, and are not globally registered:
 
