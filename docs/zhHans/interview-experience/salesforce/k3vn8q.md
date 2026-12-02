@@ -2,6 +2,8 @@
 title: OA：合并区间 + AI Assisted Repo
 description: Salesforce Software Engineer OA 面试经验
 outline: deep
+createdDate: 2026-12-02
+lastUpdated: 2026-12-02
 ---
 # Salesforce Software Engineer OA 面试经验
 
