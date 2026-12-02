@@ -1,5 +1,5 @@
 {
-  "company": "Amazon",
+  "company": "amazon",
   "sourceType": "repost",
   "source": {
     "site": "一亩三分地",
@@ -9,7 +9,7 @@
   "position": {
     "jobPostUrl": null,
     "title": "Software Development Engineer",
-    "level": "L5",
+    "level": "l5",
     "jobType": "full-time"
   },
   "applicationSource": {
@@ -23,10 +23,10 @@
   },
   "interview": {
     "date": "",
-    "result": "reject",
+    "result": "rejected",
     "rounds": [
       {
-        "roundType": "phone",
+        "roundType": "phone-screen",
         "rate": 3
       }
     ]

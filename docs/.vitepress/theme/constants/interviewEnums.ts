@@ -91,6 +91,7 @@ export const ROUND_TYPE = {
   'behavioral': { zhHans: 'BQ', en: 'Behavioral' },
   'hiring-manager': { zhHans: 'HM 面', en: 'Hiring manager' },
   'onsite': { zhHans: 'Onsite', en: 'Onsite' },
+  'team-match': { zhHans: 'Team Match', en: 'Team match' },
   'other': { zhHans: '其他', en: 'Other' },
 } as const satisfies EnumLabels
 
@@ -103,4 +104,10 @@ export const TIMELINE_TYPE = {
   'interview': { zhHans: '面试', en: 'Interview' },
   'result': { zhHans: '结果', en: 'Result' },
   'other': { zhHans: '其他', en: 'Other' },
+} as const satisfies EnumLabels
+
+/** comments[].role：原帖评论的发言人。不记录原 ID，页面只显示「作者」或「网友」 */
+export const COMMENT_ROLE = {
+  'author': { zhHans: '作者', en: 'Author' },
+  'user': { zhHans: '网友', en: 'User' },
 } as const satisfies EnumLabels

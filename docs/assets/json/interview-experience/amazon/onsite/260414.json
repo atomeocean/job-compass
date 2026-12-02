@@ -10,10 +10,10 @@
     "jobPostUrl": null,
     "title": "Software Engineer",
     "level": "new-grad",
-    "jobType": "string"
+    "jobType": ""
   },
   "applicationSource": {
-    "channel": "string",
+    "channel": "",
     "referralDetails": "string"
   },
   "candidate": {
@@ -23,7 +23,7 @@
   },
   "interview": {
     "date": "",
-    "result": "",
+    "result": "offer",
     "rounds": [
       {
         "roundType": "onsite",

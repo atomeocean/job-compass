@@ -1,5 +1,5 @@
 {
-  "company": "Salesforce",
+  "company": "salesforce",
   "sourceType": "repost",
   "source": {
     "site": "一亩三分地",
@@ -13,12 +13,13 @@
     "jobType": "full-time"
   },
   "applicationSource": {
-    "channel": "网上海投",
+    "channel": "direct-apply",
     "referralDetails": ""
   },
   "candidate": {
     "education": "master",
-    "background": "在职跳槽"
+    "background": "在职跳槽",
+    "yearsOfExperience": null
   },
   "interview": {
     "date": "",

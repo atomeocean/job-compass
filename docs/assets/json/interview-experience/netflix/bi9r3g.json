@@ -1,5 +1,5 @@
 {
-  "company": "Netflix",
+  "company": "netflix",
   "sourceType": "repost",
   "source": {
     "site": "一亩三分地",
@@ -9,11 +9,11 @@
   "position": {
     "jobPostUrl": null,
     "title": "Software Engineer",
-    "level": "L5",
+    "level": "l5",
     "jobType": "full-time"
   },
   "applicationSource": {
-    "channel": "网上海投",
+    "channel": "direct-apply",
     "referralDetails": ""
   },
   "candidate": {
@@ -28,7 +28,7 @@
       { "roundType": "oa", "rate": 3 },
       { "roundType": "coding", "rate": 4 },
       { "roundType": "system-design", "rate": 3},
-      { "roundType": "data-modeling", "rate": 4 },
+      { "roundType": "other", "rate": 4 },
       { "roundType": "behavioral", "rate": 2 }
     ]
   }

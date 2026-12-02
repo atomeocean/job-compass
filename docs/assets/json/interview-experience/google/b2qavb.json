@@ -1,5 +1,5 @@
 {
-  "company": "Google",
+  "company": "google",
   "sourceType": "repost",
   "source": {
     "site": "一亩三分地",
@@ -9,11 +9,11 @@
   "position": {
     "jobPostUrl": null,
     "title": "Software Engineer",
-    "level": "L4",
+    "level": "l4",
     "jobType": "full-time"
   },
   "applicationSource": {
-    "channel": "网上海投",
+    "channel": "direct-apply",
     "referralDetails": ""
   },
   "candidate": {

@@ -5,10 +5,10 @@
     "jobPostUrl": null, 
     "title": "Software Engineer",
     "level": "new-grad",
-    "jobType": "full time"
+    "jobType": "full-time"
   },
   "applicationSource": {
-    "channel": "direct apply",
+    "channel": "direct-apply",
     "referralDetails": "na"
   },
   "candidate": {
@@ -17,11 +17,11 @@
     "yearsOfExperience": 0
   },
   "interview": {
-    "date": "2026-1-7",
+    "date": "2026-01-07",
     "result": "pass",
     "rounds": [
       {
-        "roundType": "round 1",
+        "roundType": "technical",
         "rate": 5
       }
     ]
