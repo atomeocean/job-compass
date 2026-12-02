@@ -67,7 +67,7 @@ const interviewItems = [
   {"title": "Yahoo", "description": "Yahoo 面试经验分享", "href": "./yahoo/index.md", "articleCount": 1, "lastUpdated": "2026-11-18", "createdDate": "2026-11-18"},
   {"title": "Millennium Management", "description": "Millennium Management 面试经验分享", "href": "./millennium-management/index.md", "articleCount": 1, "lastUpdated": "2026-11-21", "createdDate": "2026-11-21"},
   {"title": "Cresta", "description": "Cresta 面试经验分享", "href": "./cresta/index.md", "articleCount": 1, "lastUpdated": "2026-11-25", "createdDate": "2026-11-25"},
-  {"title": "Salesforce", "description": "Salesforce 面试经验分享", "href": "./salesforce/index.md", "articleCount": 3, "lastUpdated": "2026-12-02", "createdDate": "2026-07-11"},
+  {"title": "Salesforce", "description": "Salesforce 面试经验分享", "href": "./salesforce/index.md", "articleCount": 4, "lastUpdated": "2026-12-02", "createdDate": "2026-07-11"},
 ]
 
 const totalArticles = interviewItems.reduce((sum, i) => sum + i.articleCount, 0)
