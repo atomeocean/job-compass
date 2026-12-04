@@ -22,8 +22,8 @@
     "yearsOfExperience": null
   },
   "interview": {
-    "date": "",
-    "result": "waitlist",
+    "date": "2026",
+    "result": "pending",
     "rounds": [
       { "roundType": "phone-screen", "rate": null }
     ]
