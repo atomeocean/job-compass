@@ -23,7 +23,7 @@
   },
   "interview": {
     "date": "",
-    "result": "waitlist",
+    "result": "pending",
     "rounds": [
       { "roundType": "phone-screen", "rate": null }
     ]
