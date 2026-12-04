@@ -2,14 +2,14 @@
   "company": "amazon",
   "sourceType": "repost",
   "source": {
-    "site": "LeetCode",
-    "author": "匿名用户",
-    "link": "https://leetcode.com/discuss/post/8623926/aws-dublin-sde-1-software-engineer-dubli-15my/"
+    "site": "一亩三分地",
+    "author": "匿名用户-QXDLM",
+    "link": "https://www.1point3acres.com/bbs/thread-1199019-1-1.html"
   },
   "position": {
     "jobPostUrl": null,
-    "title": "Software Development Engineer I (AWS Dublin)",
-    "level": "sde1",
+    "title": "Software Development Engineer",
+    "level": "senior",
     "jobType": "full-time"
   },
   "applicationSource": {
@@ -17,23 +17,15 @@
     "referralDetails": ""
   },
   "candidate": {
-    "education": "bachelor",
-    "background": "B.Tech CS（印度 Tier 1 学校），现任 Software Engineer 2，之前在印度 ~FAANG 公司做 SDE 1，在职跳槽",
-    "yearsOfExperience": 3.25
+    "education": "master",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
   },
   "interview": {
-    "date": "2026-11",
-    "result": "rejected",
-    "resultNote": "Recruiter 反馈 HLD 未达标",
+    "date": "",
+    "result": "waitlist",
     "rounds": [
-      { "roundType": "oa", "rate": null },
-      { "roundType": "recruiter-screen", "rate": null },
-      { "roundType": "technical", "rate": null },
-      { "roundType": "onsite", "rate": null },
-      { "roundType": "hiring-manager", "rate": null },
-      { "roundType": "onsite", "rate": null },
-      { "roundType": "onsite", "rate": null },
-      { "roundType": "onsite", "rate": null }
+      { "roundType": "phone-screen", "rate": null }
     ]
   },
   "highlights": [],
