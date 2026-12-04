@@ -1,0 +1,41 @@
+{
+  "company": "amazon",
+  "sourceType": "repost",
+  "source": {
+    "site": "LeetCode",
+    "author": "匿名用户",
+    "link": "https://leetcode.com/discuss/post/8623926/aws-dublin-sde-1-software-engineer-dubli-15my/"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Development Engineer I (AWS Dublin)",
+    "level": "sde1",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "direct-apply",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "bachelor",
+    "background": "B.Tech CS，印度 ~FAANG 在职跳槽",
+    "yearsOfExperience": 3.25
+  },
+  "interview": {
+    "date": "2026-11",
+    "result": "rejected",
+    "resultNote": "Recruiter 反馈 HLD 未达标",
+    "rounds": [
+      { "roundType": "oa", "rate": null },
+      { "roundType": "recruiter-screen", "rate": null },
+      { "roundType": "technical", "rate": null },
+      { "roundType": "onsite", "rate": null },
+      { "roundType": "hiring-manager", "rate": null },
+      { "roundType": "onsite", "rate": null },
+      { "roundType": "onsite", "rate": null },
+      { "roundType": "onsite", "rate": null }
+    ]
+  },
+  "highlights": [],
+  "timeline": []
+}
