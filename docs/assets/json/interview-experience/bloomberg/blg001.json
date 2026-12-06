@@ -1,0 +1,36 @@
+{
+  "company": "bloomberg",
+  "sourceType": "repost",
+  "source": {
+    "site": "Leetcode",
+    "author": "匿名",
+    "link": "https://leetcode.com/discuss/post/8634431/bloomberg-interview-experience-by-mayapl-2z3n/"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "Unknown",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": null,
+    "referralDetails": null
+  },
+  "candidate": {
+    "education": null,
+    "background": null,
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": null,
+    "result": "rejected",
+    "rounds": [
+      {
+        "roundType": "phone-screen",
+        "rate": null
+      }
+    ]
+  },
+  "highlights": [],
+  "timeline": []
+}
