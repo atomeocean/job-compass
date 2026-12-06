@@ -1,0 +1,44 @@
+{
+  "company": "infosys",
+  "sourceType": "repost",
+  "source": {
+    "site": "GeeksforGeeks",
+    "author": "匿名",
+    "link": "https://www.geeksforgeeks.org/interview-experiences/infosys-interview-experience-specialist-programmer-sp-dse-off-campus-sep-2026/"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Specialist Programmer (SP) / Digital Specialist Engineer (DSE)",
+    "level": null,
+    "jobType": null
+  },
+  "applicationSource": {
+    "channel": "off-campus",
+    "referralDetails": null
+  },
+  "candidate": {
+    "education": null,
+    "background": "应届毕业生",
+    "yearsOfExperience": 0
+  },
+  "interview": {
+    "date": "2026-09-25",
+    "result": "pending",
+    "rounds": [
+      {
+        "roundType": "oa",
+        "rate": null
+      },
+      {
+        "roundType": "coding-test",
+        "rate": null
+      },
+      {
+        "roundType": "technical",
+        "rate": null
+      }
+    ]
+  },
+  "highlights": [],
+  "timeline": []
+}
