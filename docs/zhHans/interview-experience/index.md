@@ -1,7 +1,7 @@
 ---
 title: 面试经验
 createdDate: 2025-08-05
-lastUpdated: 2026-12-04
+lastUpdated: 2026-12-08
 layout: page
 sidebar: false
 ---
@@ -23,7 +23,7 @@ const interviewItems = [
   {"title": "Notion", "description": "Notion 面试经验分享", "href": "./notion/index.md", "articleCount": 1, "lastUpdated": "2026-07-08", "createdDate": "2026-06-05"},
   {"title": "Meta", "description": "SWE 电面 / NG / OA / Recruiter Call", "href": "./meta/index.md", "articleCount": 6, "lastUpdated": "2026-11-11", "createdDate": "2025-09-26"},
   {"title": "Airbnb", "description": "SWE 全流程面经与时间线", "href": "./airbnb/index.md", "articleCount": 2, "lastUpdated": "2026-06-26", "createdDate": "2025-11-25"},
-  {"title": "Bloomberg", "description": "Bloomberg 面试经验分享", "href": "./bloomberg/index.md", "articleCount": 5, "lastUpdated": "2026-11-24", "createdDate": "2025-11-21"},
+  {"title": "Bloomberg", "description": "Bloomberg 面试经验分享", "href": "./bloomberg/index.md", "articleCount": 6, "lastUpdated": "2026-12-07", "createdDate": "2025-11-21"},
   {"title": "Oracle", "description": "Oracle 面试经验分享", "href": "./oracle/index.md", "articleCount": 4, "lastUpdated": "2026-11-18", "createdDate": "2026-06-09"},
   {"title": "Uber", "description": "Uber 面试经验分享", "href": "./uber/index.md", "articleCount": 12, "lastUpdated": "2026-10-21", "createdDate": "2025-11-21"},
   {"title": "TikTok", "description": "TikTok 面试经验分享", "href": "./tiktok/index.md", "articleCount": 8, "lastUpdated": "2026-11-30", "createdDate": "2025-09-26"},
@@ -68,6 +68,7 @@ const interviewItems = [
   {"title": "Millennium Management", "description": "Millennium Management 面试经验分享", "href": "./millennium-management/index.md", "articleCount": 1, "lastUpdated": "2026-11-21", "createdDate": "2026-11-21"},
   {"title": "Cresta", "description": "Cresta 面试经验分享", "href": "./cresta/index.md", "articleCount": 1, "lastUpdated": "2026-11-25", "createdDate": "2026-11-25"},
   {"title": "Salesforce", "description": "Salesforce 面试经验分享", "href": "./salesforce/index.md", "articleCount": 4, "lastUpdated": "2026-12-02", "createdDate": "2026-07-11"},
+  {"title": "Shopify", "description": "Shopify 面试经验分享", "href": "./shopify/index.md", "articleCount": 1, "lastUpdated": "2026-12-08", "createdDate": "2026-12-08"}
 ]
 
 const totalArticles = interviewItems.reduce((sum, i) => sum + i.articleCount, 0)
