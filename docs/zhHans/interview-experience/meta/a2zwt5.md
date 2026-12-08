@@ -2,6 +2,8 @@
 title: Onsite AI Coding
 description: Meta DSA Onsite面试经验
 outline: deep
+createdDate: 2026-12-08
+lastUpdated: 2026-12-08
 ---
 # Meta DSA Onsite面试经验
 
