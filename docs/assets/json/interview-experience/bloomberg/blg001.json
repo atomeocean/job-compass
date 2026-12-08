@@ -1,0 +1,33 @@
+{
+  "company": "bloomberg",
+  "sourceType": "repost",
+  "source": {
+    "site": "LeetCode",
+    "author": "mayaplan",
+    "link": "https://leetcode.com/discuss/post/8634431/bloomberg-interview-experience-by-mayapl-2z3n/"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "",
+    "level": "",
+    "jobType": ""
+  },
+  "applicationSource": {
+    "channel": "",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "",
+    "background": "",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "rejected",
+    "rounds": [
+      { "roundType": "phone-screen", "rate": null }
+    ]
+  },
+  "highlights": [],
+  "timeline": []
+}
