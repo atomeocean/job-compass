@@ -1,7 +1,7 @@
 ---
 title: 面试经验
 createdDate: 2025-08-05
-lastUpdated: 2026-12-07
+lastUpdated: 2026-12-08
 layout: page
 sidebar: false
 ---
@@ -68,6 +68,7 @@ const interviewItems = [
   {"title": "Millennium Management", "description": "Millennium Management 面试经验分享", "href": "./millennium-management/index.md", "articleCount": 1, "lastUpdated": "2026-11-21", "createdDate": "2026-11-21"},
   {"title": "Cresta", "description": "Cresta 面试经验分享", "href": "./cresta/index.md", "articleCount": 1, "lastUpdated": "2026-11-25", "createdDate": "2026-11-25"},
   {"title": "Salesforce", "description": "Salesforce 面试经验分享", "href": "./salesforce/index.md", "articleCount": 4, "lastUpdated": "2026-12-02", "createdDate": "2026-07-11"},
+  {"title": "Shopify", "description": "Shopify 面试经验分享", "href": "./shopify/index.md", "articleCount": 1, "lastUpdated": "2026-12-08", "createdDate": "2026-12-08"}
 ]
 
 const totalArticles = interviewItems.reduce((sum, i) => sum + i.articleCount, 0)
