@@ -2,6 +2,8 @@
 title: Code Craft 电面
 description: DoorDash Senior 后端 SDE 电面面试经验
 outline: deep
+createdDate: 2026-12-09
+lastUpdated: 2026-12-09
 ---
 # DoorDash Senior 后端 SDE 电面面试经验
 
