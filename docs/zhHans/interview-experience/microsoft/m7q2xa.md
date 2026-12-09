@@ -1,5 +1,5 @@
 ---
-title: SE 社招 OA
+title: SE 社招 OA 面经
 description: Microsoft 社招 Software Engineer OA面试经验
 outline: deep
 createdDate: 2026-12-09
@@ -15,13 +15,13 @@ lastUpdated: 2026-12-09
 
 第一题是[house robber](https://leetcode.com/problems/house-robber/)的变种，需要加上质数相关的逻辑，如下
 
-**Problem Description**
+**问题描述**：
 
 A traveler moves through cities represented by an array of integers, where each integer indicates the money spent (negative) or earned (positive) in that city per day. The journey starts at city 0 and ends at city (n-1). The traveler can move to either an adjacent city or a city that is p steps away, where p is any prime number ending in 3.
 
 Determine the maximum money the traveler can have at the end of the journey.
 
-**Example**
+**示例**：
 
 cities = [0, 100, 200, -500, -100, -150, -50]
 
@@ -31,16 +31,17 @@ The traveler starts from the 0th city, moves to the 1st and earns 100, moves to 
 
 The traveler only moves to (i+1)th or (i+3)th cities since 3 is the only prime that ends with the digit 3 in the range of the array cities.
 
-**Function Description**
+**方法描述**：
 
 Complete the function optimalJourneyTotal in the editor with the following parameters:
 
-- int cities[n]: cities[i] represents the amount of money earned or spent in the ith city. Returns int: the maximum amount of money at the end of the journey.
+- int cities[n]: cities[i] represents the amount of money earned or spent in the ith city. 
+- Returns int: the maximum amount of money at the end of the journey.
 
-**Constraints**
-- (1 <= n <= 10^4)
-- (-10^4 <= cities[i] <= 10^4)
-- (cities[0]=0)
+**限制**：
+- 1 <= n <= 10^4
+- -10^4 <= cities[i] <= 10^4
+- cities[0]=0
 
 ### 第二题
 
