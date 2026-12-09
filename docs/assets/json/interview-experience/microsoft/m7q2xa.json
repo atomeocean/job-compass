@@ -23,7 +23,7 @@
   },
   "interview": {
     "date": "",
-    "result": "other",
+    "result": "unknown",
     "rounds": [
       { "roundType": "oa", "rate": 3 }
     ]
