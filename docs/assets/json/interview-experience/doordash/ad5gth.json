@@ -1,0 +1,33 @@
+{
+  "company": "doordash",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "匿名用户-XOLZU",
+    "link": "https://www.1point3acres.com/bbs/thread-1198907-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Backend Software Engineer",
+    "level": "senior",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "recruiter",
+    "referralDetails": "猎头"
+  },
+  "candidate": {
+    "education": "master",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "other",
+    "rounds": [
+      { "roundType": "phone-screen", "rate": 3 }
+    ]
+  },
+  "highlights": [],
+  "timeline": []
+}
