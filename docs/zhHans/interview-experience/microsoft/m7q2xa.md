@@ -2,6 +2,8 @@
 title: SE 社招 OA
 description: Microsoft 社招 Software Engineer OA面试经验
 outline: deep
+createdDate: 2026-12-09
+lastUpdated: 2026-12-09
 ---
 # Microsoft 社招 Software Engineer OA面试经验
 
