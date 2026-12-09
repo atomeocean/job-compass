@@ -2,6 +2,8 @@
 title: EC2 Onsite 挂经
 description: Amazon EC2 Software Development Engineer Onsite面试经验
 outline: deep
+createdDate: 2026-12-09
+lastUpdated: 2026-12-09
 ---
 # Amazon EC2 Software Development Engineer Onsite面试经验
 
