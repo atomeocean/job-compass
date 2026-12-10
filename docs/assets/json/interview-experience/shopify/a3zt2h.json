@@ -23,7 +23,7 @@
   },
   "interview": {
     "date": "",
-    "result": "pending",
+    "result": "rejected",
     "resultNote": "12 月 3 日收到拒信，标准模板，未给具体原因（评论区补充）",
     "rounds": [
       { "roundType": "coding", "rate": 3 }
