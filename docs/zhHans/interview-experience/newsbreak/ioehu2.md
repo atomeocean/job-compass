@@ -1,7 +1,7 @@
 ---
 title: {SDE}
 createdDate: {2026-12-10}
-lastUpdated: {2026-12-10}
+lastUpdated: 2026-12-10
 outline: deep
 ---
 # NewsBreak SDE 面试经验
