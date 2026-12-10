@@ -39,7 +39,7 @@ coding是实现画图程序里的填充，其实就是[number of islands](https:
 
 第四轮，behavior是讲一次在信息不全时怎么做决定。
 
-coding是一个stack题，类似于[basic calculator ii](https://leetcode.com/problems/basic-calculator-ii/).
+coding是一个stack题，类似于[basic calculator ii](https://leetcode.com/problems/basic-calculator-ii/)
 
 ## 面试结果反馈
 
