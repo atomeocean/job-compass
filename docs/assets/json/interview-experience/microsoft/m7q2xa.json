@@ -29,5 +29,9 @@
     ]
   },
   "highlights": [],
-  "timeline": []
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-01", "content": "第一题这个变种还挺少见的" },
+    { "id": 2, "role": "author", "date": "2026-12-02", "replyTo": 1, "content": "确实，先把isPrime实现一下，再用DP，不难就是" }
+  ]
 }
