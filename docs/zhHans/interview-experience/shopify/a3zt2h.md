@@ -11,7 +11,8 @@ lastUpdated: 2026-12-08
 
 ## 面试详情
 
-**背景**：网上海投，recruiter 联系之后先做了一个 online assessment，然后约了 75 分钟的 pair programming，视频共享屏幕，用自己的 IDE，面试官说 AI 可以用。
+- **背景**：网上海投，recruiter 联系之后先做了一个 online assessment，然后约了 75 分钟的 pair programming，视频共享屏幕，用自己的 IDE，面试官说 AI 可以用。
+- **结果**：12 月 3 日收到拒信，标准模板，未给具体原因（评论区补充）。
 
 ### Pair Programming：Roomba
 
