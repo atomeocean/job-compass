@@ -24,10 +24,18 @@
   "interview": {
     "date": "",
     "result": "pending",
+    "resultNote": "12 月 3 日收到拒信，标准模板，未给具体原因（评论区补充）",
     "rounds": [
       { "roundType": "coding", "rate": 3 }
     ]
   },
   "highlights": [],
-  "timeline": []
+  "timeline": [
+    { "date": "2026-12-03", "event": "收到拒信", "type": "result" }
+  ],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-01", "content": "恭喜走到这轮，祝顺利出结果。" },
+    { "id": 2, "role": "author", "date": "2026-12-02", "replyTo": 1, "content": "谢谢，出结果了我会来更新。" },
+    { "id": 3, "role": "author", "date": "2026-12-03", "content": "更新一下结果：12 月 3 日收到拒信，标准模板，没有给具体原因。面试时感觉还不错，最后还是挂了，给大家参考。" }
+  ]
 }
