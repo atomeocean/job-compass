@@ -3,7 +3,7 @@ title: Senior SWE AI Round
 description: Shopify Senior Software Engineer AI Round 面试经验
 outline: deep
 createdDate: 2026-12-08
-lastUpdated: 2026-12-08
+lastUpdated: 2026-12-10
 ---
 # Shopify Senior Software Engineer AI Round 面试经验
 
