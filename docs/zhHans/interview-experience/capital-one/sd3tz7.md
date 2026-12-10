@@ -2,6 +2,8 @@
 title: L4 Full Stack SDE Power Day
 description: Capital One Level 4 Full Stack SDE Power Day面试经验
 outline: deep
+createdDate: 2026-12-10
+lastUpdated: 2026-12-10
 ---
 # Capital One Level 4 Full Stack SDE Power Day面试经验
 
