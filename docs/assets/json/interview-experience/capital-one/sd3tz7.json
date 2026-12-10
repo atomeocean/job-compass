@@ -23,10 +23,13 @@
   },
   "interview": {
     "date": "",
-    "result": "other",
+    "result": "unknown",
     "rounds": [
-      { "roundType": "onsite", "rate": 3 }
-    ],
+      { "roundType": "behavioral", "rate": null },
+      { "roundType": "system-design", "rate": null },
+      { "roundType": "coding", "rate": null },
+      { "roundType": "other", "rate": null }
+    ]
   },
   "highlights": [],
   "timeline": []
