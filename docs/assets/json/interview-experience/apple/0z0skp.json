@@ -1,0 +1,44 @@
+{
+  "company": "apple",
+  "sourceType": "repost",
+  "source": {
+    "site": "GeeksforGeeks",
+    "author": "",
+    "link": "https://www.geeksforgeeks.org/interview-experiences/apple-interview-experience-sde-on-campus-2024/"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "SDE",
+    "level": "intern",
+    "jobType": "internship"
+  },
+  "applicationSource": {
+    "channel": "",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "",
+    "background": "",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "pass",
+    "rounds": [
+      {
+        "roundType": "oa",
+        "rate": null
+      },
+      {
+        "roundType": "technical",
+        "rate": null
+      },
+      {
+        "roundType": "hiring-manager",
+        "rate": null
+      }
+    ]
+  },
+  "highlights": [],
+  "timeline": []
+}
