@@ -1,0 +1,29 @@
+{
+  "company": "newsbreak", 
+  "sourceType": "original",
+  "position": { 
+    "jobPostUrl": null, 
+    "title": "Software Engineer", 
+    "level": "mid-level", 
+    "jobType": "full-time" 
+  },
+  "applicationSource": {  
+    "channel": "direct-apply", 
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "master", 
+    "background": "",
+    "yearsOfExperience": 3 
+  },
+  "interview": { 
+    "date": "2025-06-12", 
+    "result": "pass", 
+    "rounds": [ 
+      {
+        "roundType": "technical", 
+        "rate": 3 
+      }
+    ]
+  }
+}

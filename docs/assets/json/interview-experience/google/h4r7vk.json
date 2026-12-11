@@ -1,0 +1,46 @@
+{
+  "company": "google",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "hiroki4real",
+    "link": "https://www.1point3acres.com/bbs/thread-1198370-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "PhD SWE Intern",
+    "level": "intern",
+    "jobType": "internship"
+  },
+  "applicationSource": {
+    "channel": "referral",
+    "referralDetails": "师兄内推"
+  },
+  "candidate": {
+    "education": "phd",
+    "background": "CS PhD 博四，研究方向 systems / security",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "2026-10-12",
+    "result": "offer",
+    "rounds": [
+      { "roundType": "onsite", "rate": 2 },
+      { "roundType": "onsite", "rate": 2 },
+      { "roundType": "team-match", "rate": null },
+      { "roundType": "team-match", "rate": null }
+]
+  },
+  "highlights": [],
+  "timeline": [
+    { "date": "2026-09-21", "event": "官网投递", "type": "apply" },
+    { "date": "2026-09-27", "event": "补了师兄的 referral", "type": "other" },
+    { "date": "2026-09-30", "event": "收到 HR reachout 约面", "type": "reply" },
+    { "date": "2026-10-12", "event": "两轮 B2B VO", "type": "interview", "rounds": [1, 2] },
+    { "date": "2026-10-23", "event": "过面进 TM", "type": "result" },
+    { "date": "2026-11-10", "event": "收到两个组的 TM 邀请", "type": "schedule" },
+    { "date": "2026-11-12", "event": "聊第一个组", "type": "interview", "rounds": [3], "note": "GCP Kirkland" },
+    { "date": "2026-11-13", "event": "聊第二个组", "type": "interview", "rounds": [4], "note": "TI Dev Sunnyvale" },
+    { "date": "2026-11-24", "event": "拒了第一个组，match 了第二个组", "type": "result" }
+  ]
+}
