@@ -1,5 +1,5 @@
 ---
-title: SDE
+title: SDE 第一轮
 createdDate: 2026-12-10
 lastUpdated: 2026-12-11
 outline: deep
@@ -8,10 +8,7 @@ outline: deep
 
 <InterviewDetail />
 
-
 ## 面试基本信息
-
-- 面试时间：2025年Q2
 
 ## 面试过程
 
