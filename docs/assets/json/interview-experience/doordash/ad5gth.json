@@ -29,5 +29,12 @@
     ]
   },
   "highlights": [],
-  "timeline": []
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-01 05:14", "content": "刀大师貌似开始换新题了\n我 onsite 也遇到了全新的 debug round，完全不是 random dasher picker/round robin。刚好在旅游，回去也整理下面经分享" },
+    { "id": 2, "role": "user", "date": "2026-12-02 06:21", "content": "白板 写吗? 还是 要跑 run test casese" },
+    { "id": 3, "role": "user", "date": "2026-12-02 11:56", "replyTo": 1, "content": "Hi，你也参加了 AI builder 面试吗？能把那一轮的题目也告诉我吗？" },
+    { "id": 4, "role": "user", "date": "2026-12-08", "content": "这是onsite还是店面？看起来不是ai coding round" },
+    { "id": 5, "role": "user", "date": "2026-12-08", "replyTo": 1, "content": "能否分享一下你在调试环节中遇到的情况 ?" }
+  ]
 }
