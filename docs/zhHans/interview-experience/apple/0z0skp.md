@@ -2,6 +2,8 @@
 title: SDE Intern
 description: Apple Intern SDE 面试经验
 outline: deep
+createdDate: 2026-12-11
+lastUpdated: 2026-12-11
 ---
 # Apple Intern SDE 面试经验
 
