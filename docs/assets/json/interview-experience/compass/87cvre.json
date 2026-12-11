@@ -22,6 +22,10 @@
     "rounds": [
       {
         "roundType": "behavioral",
+        "rate": 3
+      }，
+      {
+        "roundType": "behavioral",
         "rate": 4
       }
     ]
