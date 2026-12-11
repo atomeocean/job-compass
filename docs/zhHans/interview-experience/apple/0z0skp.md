@@ -1,153 +1,44 @@
 ---
-title: SDE Intern
-description: Apple Intern SDE 面试经验
+title: MLE Agentic AI Virtual Onsite 挂经
+description: Apple MLE Agentic AI Virtual Onsite 面试经验
 outline: deep
-createdDate: 2026-12-11
-lastUpdated: 2026-12-11
 ---
-# Apple Intern SDE 面试经验
+# Apple MLE Agentic AI Virtual Onsite 面试经验
 
 <InterviewDetail />
 
 ## 面试详情
 
-我注意到这里很少关于苹果面试经验细节的文章，所以我决定分享我的经历希望可以帮到别人。以下是我的历程的细节。
+- **团队**：VCV（评论区补充）
+- **HM 面**：简历项目 + 一个随便聊的系统设计（评论区补充）
+- **流程**：海投之后先是recruiter联系我。之后HM面和Onsite安排都很快，总共一个月的样子。据信也是一周之内发。（评论区补充）
 
-工作描述
+跟HM聊天之后进入 Onsite
 
-Apple在寻找具有很强沟通和人际交往技能，并且可以有效与多元商业和技术小组合作的人。他们寻求在解决问题上有积极态度的主动候选人。
+### 第一轮：简历 + System Design
 
-面试轮概括
+第一轮前半部分拷问简历，下半部分是system design，agentic ai处理data stream。
 
-- 简历入围筛选
-- 在线考试
-- 第一轮面试-技术（淘汰轮）
-- 第二轮面试-技术管理类
+### 第二轮：Coding
 
-### 第一轮：简历筛选入围
+第二轮coding，[LRU cache](https://leetcode.com/problems/lru-cache/)，followup是有没有其他解法，我说了用python的OrderedDict。然后问[LFU](https://leetcode.com/problems/lfu-cache/)可以用什么思路解，以及CAS定理。
 
-在这一轮中，苹果基于他们的简历筛选了候选人，只有那些没有积压的才会被选中继续
+### 第三轮：Agentic 设计 + System Design
 
-### 第二轮：在线考试
+第三轮上半部分泛泛而谈各种关于agentic设计的小问题，比如什么时候用multi agent，RAG比regex，长上下文怎么处理，怎么context assembly之类的问题。下半部分设计chatGPT。
 
-线上考试由一个编程问题和MCQs构成
+### 第四轮：Behavior
 
-编程问题
-
-这是一个LeetCode问题
-
-想象一下你在玩一个游戏，你需要穿过一系列石头来到达最后的石头。每个石头都有一个数字来说明你可以向前跳的最大步数。从第一块石头开始，判断你是否能到达最后的石头。如果是可能的就返回true，否则就是false。
-
-- 输入：[2, 3, 1, 1, 4]
-- 输出：true
-- 解释：从第一块石头跳一步去第二块，然后花三步直接跳到最后一块。
-
-多选题：
-
-这总共有10个关注核心电脑科学的题比如：
-
-- DBMS
-- OS
-- OOPs
-- DSA
-
-小贴士：
-
-在网上阅读并且练习很多有关于这些有关核心主题的MCQs
-
-在LeetCode上练习编程是必要的。
-
-大概五十个候选人被筛选到了下一轮。
-
-### 第三轮：技术面试（淘汰轮）
-
-平台：Webex和CoderPad（为配对编程）
-
-这一轮是线上面试，并且公司会询问我们偏好的时间段。我被一个非常有礼貌和平易近人的Senior Software Engineer面试
-
-以下是被问到的：
-
-编程问题
-
-- Merge Sort：我被要求实现Merge Sort，分析它的时间复杂性并且考虑边界情况。
-- 时间复杂性分析：我被给了几个编程片段并且被要求分析他们的时间复杂性。
-- SQL取数：一个棘手的SQL取数被展示，并且我被要求提供它的输出。
-
-项目相关问题：
-
-- 一个我简历上罗列的所有项目的详细浏览
-- 几个管理相关的问题，比如我在我的项目和学习方法中是如何处理矛盾的。
-
-面试官最后询问我是否有问题，我是回答了一些模版问题。
-
-小提示：
-
-对你的简历上的项目要非常清楚。完全地了解他们，包括所有技术细节。
-
-大概35-40个候选人被筛选到了下一轮。
-
-### 第四轮：技术管理面试
-
-平台：Webex和CoderPad（为配对编程）
-
-这一轮同样是线上进行，我准备了一系列管理问题。但是，这轮面试实际上和我期待的不同。我被一个Senior Software Manager面试并问我直接开始配对编程
-
-编程问题（配对编程）
-
-N-Queens问题：
-
-经理描述了一个模糊的问题但没有直接提到问题的名字
-
-我认出了它是一个N-Queens问题并且可以在25分钟之内写出一个有效的答案。
-
-- N-Queens问题
-
-管理类问题
-
-- 你会如何管理和组员的矛盾
-- 你在项目里遇到的挑战是什么
-- 你认为你的项目有多大的影响
-
-随机问题（意外反转！）
-
-- 你的大学是什么时候建立的
-- 你为什么喜欢你的大学
-
-小贴士：
-
-你的自信和你能多好的管理挑战是这轮的关键
-
-保持冷静，诚实并且自信的回答
-
-## 面试体验
-
-结果
-
-在所有候选人中有五个被SDE实习生岗位录取，并且我是其中之一
-
-最后想法
-
-我希望你可以觉得这篇文章对你在准备苹果面试有帮助
-
-祝所有未来的候选人好运
-
-谢谢你的阅读
-
-## 面试结果反馈
-
-- **最终结果**：通过
-
-## 投稿人的理解与总结
-
-这是一个相对基础的苹果实习生岗位面试，要求候选人在有基本算法理解和熟练度的基础上和组员进行合作。筛选中尤其看重合作和沟通能力还有责任意识。
+最后一轮Behavior, 用简历上的具体项目答。
 
 <ReferenceSource
 :sources="[
 {
-title: 'Apple Interview Experience| SDE| ( On Campus) 2024',
-link: 'https://www.geeksforgeeks.org/interview-experiences/apple-interview-experience-sde-on-campus-2024/',
-site: 'GeeksforGeeks',
-date: '2025-07-23',
+title: '苹果 MLE Agentic AI Virtual Onsite 挂经',
+link: 'https://www.1point3acres.com/bbs/thread-1198153-1-1.html',
+site: '一亩三分地',
+author: '匿名用户-XQR42',
+date: '2026-11-24',
 category: '海外面经'
 }
 ]"
