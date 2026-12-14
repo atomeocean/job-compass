@@ -2,6 +2,8 @@
 title: 27NG 过经
 description: Atlassian NG Software Engineer 视频面试面试经验
 outline: deep
+createdDate: 2026-12-14
+lastUpdated: 2026-12-14
 ---
 # Atlassian NG Software Engineer 视频面试面试经验
 
