@@ -1,0 +1,38 @@
+{
+  "company": "nexhealth",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "匿名用户-U1OXI",
+    "link": "https://www.1point3acres.com/bbs/thread-1199712-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "experienced",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "recruiter",
+    "referralDetails": "猎头"
+  },
+  "candidate": {
+    "education": "master",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "pass",
+    "rounds": [
+      { "roundType": "onsite", "rate": 3 }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-07", "content": "还有 CEO 聊天这一轮，挺特别的。" },
+    { "id": 2, "role": "user", "date": "2026-12-07", "content": "先恭喜啊！\n\nlz可以透露下面的是什么岗位吗？lz是工签还是有卡了，谢谢" },
+    { "id": 3, "role": "user", "date": "2026-12-10 07:24", "content": "lz是海投的吗 可以加个联系方式了解一下吗" }
+  ]
+}
