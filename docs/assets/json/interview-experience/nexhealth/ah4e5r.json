@@ -23,9 +23,12 @@
   },
   "interview": {
     "date": "",
-    "result": "pass",
+    "result": "unknown",
+    "resultNote": "通过技术面，进入 reference check / CEO 聊天",
     "rounds": [
-      { "roundType": "onsite", "rate": 3 }
+      { "roundType": "onsite", "rate": null },
+      { "roundType": "onsite", "rate": null },
+      { "roundType": "onsite", "rate": null }
     ]
   },
   "highlights": [],
