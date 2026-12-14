@@ -1,9 +1,9 @@
 ---
 title: 27NG 过经
-description: Atlassian NG Software Engineer 视频面试面试经验
+description: Atlassian NG Software Engineer 视频面试经验
 outline: deep
 ---
-# Atlassian NG Software Engineer 视频面试面试经验
+# Atlassian NG Software Engineer 视频面试经验
 
 <InterviewDetail />
 
@@ -33,6 +33,8 @@ OA在leetcode上有原题。我记得有道bit manipulation很tricky，平时没
 总体感觉面试官挺友好，hr约面试很快，但平常的邮件回复效率一般。
 
 求米！
+
+Final round 后约一周收到 offer（评论区补充）
 
 <ReferenceSource
 :sources="[
