@@ -1,0 +1,48 @@
+{
+  "company": "atlassian",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "匿名用户-EV8YH",
+    "link": "https://www.1point3acres.com/bbs/thread-1199732-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "new-grad",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "direct-apply",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "bachelor",
+    "background": "应届毕业生",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "pass",
+    "rounds": [
+      { "roundType": "oa", "rate": null },
+      { "roundType": "coding", "rate": null },
+      { "roundType": "other", "rate": null },
+      { "roundType": "behavioral", "rate": null }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-07", "content": "恭喜过经！请问 OA 一共几道题啊？" },
+    { "id": 2, "role": "user", "date": "2026-12-07", "content": "贴主请问 final round 之后大概多少天收到结果呀~" },
+    { "id": 3, "role": "author", "date": "2026-12-07", "replyTo": 1, "content": "3题！" },
+    { "id": 4, "role": "author", "date": "2026-12-07", "replyTo": 2, "content": "大概一周～" },
+    { "id": 5, "role": "user", "date": "2026-12-08", "replyTo": 4, "content": "笨人12月1号面的，现在还没动静，昏厥了" },
+    { "id": 6, "role": "author", "date": "2026-12-08", "replyTo": 5, "content": "不要急！我是11月中旬就面了hhh" },
+    { "id": 7, "role": "user", "date": "2026-12-08", "replyTo": 6, "content": "还在等吗难道" },
+    { "id": 8, "role": "author", "date": "2026-12-08", "replyTo": 7, "content": "收到offer啦，final round大概1一周后給的offer" },
+    { "id": 9, "role": "author", "date": "2026-12-08", "replyTo": 7, "content": "我有个朋友同一时间面的，还在等" },
+    { "id": 10, "role": "user", "date": "2026-12-08", "replyTo": 9, "content": "难道他们有 wl，这未免也太久了 lol" }
+  ]
+}
