@@ -2,6 +2,8 @@
 title: Senior Software Developer Screening挂经
 description: Confluent Senior Software Developer 技术电面面试经验
 outline: deep
+createdDate: 2026-12-14
+lastUpdated: 2026-12-15
 ---
 # Confluent Senior Software Developer 技术电面面试经验
 
