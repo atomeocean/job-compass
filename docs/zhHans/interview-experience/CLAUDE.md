@@ -268,9 +268,9 @@ import CompanyInterviewList from '@ao-components/interview/CompanyInterviewList.
 ```
 
 - `title` (display name) and `description` (short blurb) are read by
-  `generate_folder_overview.py` and surface in the listings, so a missing `description` shows up
-  as generic filler text on the section page. The `title` is also the company name in every
-  article's breadcrumb, drawer and info card.
+  `generate_folder_overview.py` and by the section page's company list, so a missing
+  `description` shows up as generic filler text there. The `title` is also the company name in
+  every article's breadcrumb, drawer and info card.
 - `<CompanyInterviewList />` takes no props and is the whole point of the page: everyone landing
   here came to read 面经, so it lists all of the company's, newest 收录时间 first, with a
   实习 / 应届 / 社招 filter. It is not registered globally, so every page needs the import too. The
@@ -288,11 +288,18 @@ import CompanyInterviewList from '@ao-components/interview/CompanyInterviewList.
 
 ## Landing pages
 
-- `index.md` — the section landing page. It is **hand-maintained**: the `interviewItems` array
-  is written in the shape `generate_folder_overview.py` *would* emit, but the script does not
-  yet output `articleCount` / `lastUpdated` / `createdDate`
-  ([interviewExperienceListTypes.ts](../../.vitepress/theme/types/interviewExperienceListTypes.ts)).
-  When you add a company, add its row here too.
+- `index.md` — the section landing page. **Don't edit its company list**: `interviewItems` comes
+  from the interviewIndex.data.ts loader, which `buildInterviewIndex` in interviewNav.ts fills at
+  build time, one row per company folder that has at least one article. A new article or a new
+  company shows up with no edit here.
+  - `title` / `description` come from the company `index.md` (description falls back to
+    「<title> 面试经验分享」).
+  - `articleCount` counts the folder's articles, stage subfolders included.
+  - `createdDate` is the earliest article's `createdDate`; `lastUpdated` is the newest article's
+    `lastUpdated`. Both are written by the `update-frontmatter` workflow. When an article lacks
+    one (its bot commit never reached the PR branch), the loader falls back to the file's last
+    git commit date and prints an `[interviewIndex]` warning.
+  - A JSON-only edit doesn't change `lastUpdated`, so it doesn't move the company's 最近更新.
 - `overview.md` — **generated**, never edit by hand. Nothing links to a company-level
   `overview.md` any more; `<CompanyInterviewList />` is the list readers see, because the
   overview only knows `title` / `description` and is refreshed nightly.
