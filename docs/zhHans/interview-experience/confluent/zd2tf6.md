@@ -9,9 +9,6 @@ outline: deep
 
 ## 面试详情
 
-- **公司**：IBM/Confluent
-- **面试感受**：😐 Neutral
-
 ### 技术电面：Coding
 
 经典的key-value store with a sliding expiration window问题（[Leetcode #981](https://leetcode.com/problems/time-based-key-value-store/)）：
@@ -31,7 +28,7 @@ window size = 1 hr
 
 ## 面试体验
 
-面试官是个白男，全程友好，是pair coding的感觉，然后两天后收到系统拒信。
+面试官是个白男，全程友好，是pair coding的感觉，然后两天后收到系统拒信。做完oa的一个月之后才有HR来联系，现在已经position closed了 (评论区补充)
 
 <ReferenceSource
 :sources="[
