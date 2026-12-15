@@ -2,6 +2,8 @@
 title: 粉色汽车全套
 description: Lyft Software Engineer Onsite面试经验
 outline: deep
+createdDate: 2026-12-15
+lastUpdated: 2026-12-15
 ---
 # Lyft Software Engineer Onsite面试经验
 
