@@ -2,7 +2,7 @@
 title: 被折叠
 description: Palantir 等被折叠公司条目
 createdDate: 2025-12-31
-lastUpdated: 2026-11-04
+lastUpdated: 2026-12-15
 outline: deep
 ---
 <script setup>
