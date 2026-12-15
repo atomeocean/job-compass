@@ -2,6 +2,8 @@
 title: 第一轮tech 75min
 description: Intuit Senior Software Engineer 技术电面面试经验
 outline: deep
+createdDate: 2026-12-15
+lastUpdated: 2026-12-15
 ---
 # Intuit Senior Software Engineer 技术电面面试经验
 
