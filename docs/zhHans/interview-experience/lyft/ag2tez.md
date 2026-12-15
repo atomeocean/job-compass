@@ -2,6 +2,8 @@
 title: SWE Onsite
 description: Lyft Software Engineer Onsite面试经验
 outline: deep
+createdDate: 2026-12-15
+lastUpdated: 2026-12-15
 ---
 # 美国 Lyft 公司软件工程师面试经验
 
