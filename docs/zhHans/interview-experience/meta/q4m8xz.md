@@ -1,5 +1,5 @@
 ---
-title: OA 四道题
+title: SWE Intern OA 四道题
 description: Meta Intern Software Engineer OA面试经验
 outline: deep
 ---
@@ -41,8 +41,6 @@ outline: deep
 整体感觉这套 OA 比较偏 implementation、array manipulation 和一些实际场景下的算法变种，刷题的时候除了记原题，也可以多练习一些变种。
 
 楼主最近在准备面试，非常缺大米，想看看地里其他公司的面经和后续面试经验。如果觉得这个帖子有帮助，麻烦大家动动小手加个米！加米不扣自己的米！
-
-求大米！！！求大米！！！求大米！！！
 
 祝大家 OA 全过，面试顺利，Offer 多多！
 
