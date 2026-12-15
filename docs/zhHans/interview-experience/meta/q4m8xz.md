@@ -2,6 +2,8 @@
 title: OA 四道题
 description: Meta Intern Software Engineer OA面试经验
 outline: deep
+createdDate: 2026-12-15
+lastUpdated: 2026-12-15
 ---
 # Meta Intern Software Engineer OA面试经验
 
