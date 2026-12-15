@@ -1,0 +1,39 @@
+{
+  "company": "confluent",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "匿名用户-FN2XV",
+    "link": "https://www.1point3acres.com/bbs/thread-1199741-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Senior Software Developer",
+    "level": "senior",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "direct-apply",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "bachelor",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "rejected",
+    "rounds": [
+      { "roundType": "phone-screen", "rate": 2 }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-07", "content": "lz是做完oa多久有的回复呢" },
+    { "id": 2, "role": "user", "date": "2026-12-07", "content": "LZ我和你一样的店面，我上周五做完，还没消息，你是等了2个工作日吗" },
+    { "id": 3, "role": "author", "date": "2026-12-07", "replyTo": 2, "content": "周末收到的拒信，所以是两个自然日" },
+    { "id": 4, "role": "author", "date": "2026-12-07", "replyTo": 1, "content": "是做完oa的一个月之后才有HR来联系，现在已经position closed了" }
+  ]
+}
