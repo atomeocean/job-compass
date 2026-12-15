@@ -24,6 +24,7 @@
   "interview": {
     "date": "",
     "result": "unknown",
+    "resultNote": "降级到 Software Engineer 2 面",
     "rounds": [
       { "roundType": "technical", "rate": 3 }
     ]
