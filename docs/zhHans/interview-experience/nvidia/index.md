@@ -1,5 +1,6 @@
 ---
 title: Nvidia
+description: Nvidia 面试经验分享
 createdDate: 2025-12-07
 lastUpdated: 2026-10-30
 ---

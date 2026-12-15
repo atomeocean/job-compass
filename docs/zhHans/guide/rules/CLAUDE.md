@@ -60,8 +60,8 @@ The outcome follows the rule page's 违规处理:
 - **面经 breaking `low-quality` or `promotion`**: fold it on the PR branch, then merge. Move the
   `.md` to `interview-experience/folded-entry/` and its JSON to the mirrored
   `assets/json/interview-experience/folded-entry/`; prefix the title with the company; add a
-  `> [!CAUTION] 折叠原因` callout under `<InterviewDetail />` that links the rule; update the
-  company's and 被折叠's `articleCount` in `interview-experience/index.md`.
+  `> [!CAUTION] 折叠原因` callout under `<InterviewDetail />` that links the rule. The section
+  page's article counts follow the files at build time; there is nothing to update by hand.
 - **AI-generated content, or a violation outside 面经**: close the PR.
 
 Reply first, with the rule page, the part that breaks it, the outcome and the appeal route. The

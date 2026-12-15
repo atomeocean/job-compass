@@ -15,7 +15,7 @@ import {
   InlineLinkPreviewElementTransform
 } from "@nolebase/vitepress-plugin-inline-link-preview/markdown-it";
 import {alias} from "./alias.ts";
-import { buildInterviewCompanyNav, buildInterviewNav } from './interviewNav';
+import { buildInterviewCompanyNav, buildInterviewNav, buildInterviewSectionList } from './interviewNav';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -226,6 +226,13 @@ const vitePressConfig: UserConfig = {
   },
   ignoreDeadLinks: true,
   transformPageData(pageData, { siteConfig }) {
+    // 面经栏目页的公司列表按目录生成，不再在 index.md 里手写；docs:dev 下只改面经不会刷新，要重启
+    const sectionItems = buildInterviewSectionList(siteConfig.srcDir, pageData.filePath)
+    if (sectionItems) {
+      pageData.frontmatter.interviewItems = sectionItems
+      return
+    }
+
     // 公司目录页就是这家公司的面经列表：侧栏和大纲都用不上，和文章页一样不显示站点侧栏。
     // index.md 只是列表的壳，它的提交人不是面经作者，所以不显示贡献者；「更新于」取最新一篇面经的收录日期
     const companyNav = buildInterviewCompanyNav(siteConfig.srcDir, pageData.filePath)

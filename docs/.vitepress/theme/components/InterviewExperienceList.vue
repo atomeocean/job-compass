@@ -3,7 +3,7 @@
  * InterviewExperienceList — 面试经验公司列表
  *
  * 用于 layout: page 的 interview-experience/index.md。
- * 数据由 generate_folder_overview 脚本生成，详见
+ * 数据在构建时按公司目录生成（interviewNav.ts 的 buildInterviewSectionList），详见
  * @ao-types/interviewExperienceListTypes。
  */
 import { ref, computed } from 'vue'

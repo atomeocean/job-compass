@@ -288,11 +288,14 @@ import CompanyInterviewList from '@ao-components/interview/CompanyInterviewList.
 
 ## Landing pages
 
-- `index.md` — the section landing page. It is **hand-maintained**: the `interviewItems` array
-  is written in the shape `generate_folder_overview.py` *would* emit, but the script does not
-  yet output `articleCount` / `lastUpdated` / `createdDate`
-  ([interviewExperienceListTypes.ts](../../.vitepress/theme/types/interviewExperienceListTypes.ts)).
-  When you add a company, add its row here too.
+- `index.md` — the section landing page. **Don't edit it when adding a 面经 or a company.** Its
+  company list is built at build time by `buildInterviewSectionList` in
+  [interviewNav.ts](../../.vitepress/interviewNav.ts), which `transformPageData` puts in
+  `frontmatter.interviewItems`. Every folder here is one row: name and blurb from the company
+  `index.md` `title` / `description` (so give a new company a `description`), the count from
+  its article files (stage subfolders included), 最近更新 from the newest article
+  `lastUpdated`, 收录时间 from the oldest article `createdDate`. Under `docs:dev`, restart the
+  dev server to see a new 面经 counted.
 - `overview.md` — **generated**, never edit by hand. Nothing links to a company-level
   `overview.md` any more; `<CompanyInterviewList />` is the list readers see, because the
   overview only knows `title` / `description` and is refreshed nightly.

@@ -112,9 +112,10 @@ where.
 `frontmatter.interviewNav` and `frontmatter.sidebar = false` are set at build time by
 `transformPageData` in [config.ts](../config.ts), via [interviewNav.ts](../interviewNav.ts), the
 same way `sourceType` is. On articles `interviewNav` feeds the breadcrumb and company drawer; on
-`<company>/index.md` it feeds the breadcrumb and `<CompanyInterviewList />`. It is available
-during SSR and changes with the page on SPA navigation, but under `docs:dev` it is recomputed
-only when the Markdown file changes.
+`<company>/index.md` it feeds the breadcrumb and `<CompanyInterviewList />`. The section page
+`interview-experience/index.md` gets `frontmatter.interviewItems` the same way, for
+`<InterviewExperienceList />`. These are available during SSR and change with the page on SPA
+navigation, but under `docs:dev` they are recomputed only when the Markdown file changes.
 
 `<DocTitleMeta />` is not written by hand either — a custom markdown-it plugin in
 [config.ts](../config.ts) appends it after every `h1` during render.

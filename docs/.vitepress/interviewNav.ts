@@ -1,9 +1,12 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { basename, join, sep } from 'node:path'
+import type { InterviewExperienceItem } from './theme/types/interviewExperienceListTypes'
 import type { InterviewNav, InterviewNavItem } from './theme/types/interviewNavTypes'
 
 const REPO_URL = 'https://github.com/atomeocean/job-compass'
 
+/** 面经栏目页的源文件路径 */
+const SECTION_INDEX = 'zhHans/interview-experience/index.md'
 /** 面经文章页的源文件路径，例如 zhHans/interview-experience/google/8nmi24.md；Amazon 还有 onsite/ 这样的阶段子目录 */
 const ARTICLE_FILE = /^zhHans\/interview-experience\/([^/]+)\/(.+)\.md$/
 /** 公司目录页的源文件路径，例如 zhHans/interview-experience/google/index.md */
@@ -11,12 +14,14 @@ const COMPANY_INDEX = /^zhHans\/interview-experience\/([^/]+)\/index\.md$/
 /** 公司目录下不算面经的文件 */
 const NON_ARTICLE = new Set(['index', 'overview', 'CLAUDE'])
 
-/** frontmatter 里的单行 title；面经页和公司 index.md 都是这种写法 */
-export const readFrontmatterTitle = (file: string): string => {
+/** frontmatter 里的单行字段，如 title、description；面经页和公司 index.md 都是这种写法，没写时返回空字符串 */
+const readFrontmatterField = (file: string, key: string): string => {
   const block = readFileSync(file, 'utf-8').match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? ''
-  const title = block.match(/^title:\s*(.+?)\s*$/m)?.[1] ?? ''
-  return title.replace(/^(['"])(.*)\1$/, '$2')
+  const value = block.match(new RegExp(`^${key}:\\s*(.+?)\\s*$`, 'm'))?.[1] ?? ''
+  return value.replace(/^(['"])(.*)\1$/, '$2')
 }
+
+export const readFrontmatterTitle = (file: string): string => readFrontmatterField(file, 'title')
 
 /** createdDate 的写法不统一（2026-6-9、{2025-11-22}），统一成 YYYY-MM-DD；认不出时返回空字符串 */
 const normalizeDate = (raw: string): string => {
@@ -46,13 +51,16 @@ const readRoundTypes = (interview: any): string[] => {
   return interview?.roundType ? [interview.roundType] : []
 }
 
+/** 一家公司的全部面经文件，含阶段子目录；路径相对公司目录 */
+const listArticleFiles = (mdDir: string): string[] =>
+  listFiles(mdDir).filter((file) => file.endsWith('.md') && !NON_ARTICLE.has(basename(file, '.md')))
+
 /** 一家公司的全部面经，含阶段子目录；抽屉和公司目录页共用 */
 const readCompanyArticles = (srcDir: string, company: string): InterviewNavItem[] => {
   const mdDir = join(srcDir, 'zhHans/interview-experience', company)
   const jsonDir = join(srcDir, 'assets/json/interview-experience', company)
 
-  return listFiles(mdDir)
-    .filter((file) => file.endsWith('.md') && !NON_ARTICLE.has(basename(file, '.md')))
+  return listArticleFiles(mdDir)
     .map((file) => {
       const slug = file.slice(0, -3)
       const json = readJson(join(jsonDir, `${slug}.json`))
@@ -116,4 +124,41 @@ export function buildInterviewCompanyNav(srcDir: string, filePath: string): Inte
       (a, b) => b.createdDate.localeCompare(a.createdDate) || a.href.localeCompare(b.href),
     ),
   }
+}
+
+/**
+ * 生成面经栏目页（interview-experience/index.md）的公司列表，<InterviewExperienceList /> 用它渲染。
+ * interview-experience/ 下的每个目录算一家公司：名称和简介取公司 index.md 的 title / description，
+ * 篇数数该目录下的面经文件（含阶段子目录），最近更新取各篇 lastUpdated 的最大值，收录时间取各篇 createdDate 的最小值。
+ * 新增面经或公司都不用改栏目页。按最近更新从新到旧排，SSR 和浏览器的顺序一致。
+ * @param filePath - 相对 srcDir 的源文件路径
+ * @returns 非栏目页返回 undefined
+ */
+export function buildInterviewSectionList(srcDir: string, filePath: string): InterviewExperienceItem[] | undefined {
+  if (filePath !== SECTION_INDEX) return undefined
+  const sectionDir = join(srcDir, 'zhHans/interview-experience')
+
+  return readdirSync(sectionDir, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .map(({ name: company }) => {
+      const mdDir = join(sectionDir, company)
+      const files = listArticleFiles(mdDir).map((file) => join(mdDir, file))
+      const createdDates = files.map(readCreatedDate).filter(Boolean).sort()
+      // 没写 lastUpdated 的面经按收录时间算
+      const updatedDates = files
+        .map((file) => normalizeDate(readFrontmatterField(file, 'lastUpdated')) || readCreatedDate(file))
+        .filter(Boolean)
+        .sort()
+      const indexFile = join(mdDir, 'index.md')
+      const { title, href } = readCompany(srcDir, company)
+      return {
+        title,
+        description: (existsSync(indexFile) && readFrontmatterField(indexFile, 'description')) || `${title} 面试经验分享`,
+        href,
+        articleCount: files.length,
+        lastUpdated: updatedDates.at(-1) ?? '',
+        createdDate: createdDates[0] ?? '',
+      }
+    })
+    .sort((a, b) => b.lastUpdated.localeCompare(a.lastUpdated) || a.href.localeCompare(b.href))
 }
