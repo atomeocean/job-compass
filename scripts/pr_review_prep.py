@@ -9,7 +9,7 @@
 - PR 基本信息、CI 检查结果、已有的 review 评论（避免重复提）
 - 带新文件行号的精简 diff（去掉 "No newline at end of file" 噪音，自动生成文件只列文件名）
 - 面经 PR 的结构检查：md / json 配对、<InterviewDetail /> 位置、sourceType 与 <ReferenceSource> 是否一致、
-  公司 index.md 和栏目 index.md 是否齐全
+  公司 index.md 是否齐全（栏目首页的公司列表构建时自动生成，不用检查）
 - 来源检查材料：来源站点 / 作者 / 链接、站点是否常见、同一作者已收录的面经（含被折叠的）、
   新增行里的推广 / 导流关键词。只做文本检查，不访问来源链接。
 
@@ -25,7 +25,6 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent.parent
 MD_PREFIX = "docs/zhHans/interview-experience/"
 JSON_PREFIX = "docs/assets/json/interview-experience/"
-SECTION_INDEX = MD_PREFIX + "index.md"
 FOLDED_DIR = "folded-entry"
 BOT_LOGINS = {"app/github-actions", "github-actions", "github-actions[bot]"}
 
@@ -185,8 +184,6 @@ def check_interview(paths: list[str], diff_files: dict[str, list[str]]) -> None:
             idx = MD_PREFIX + company_dir + "/index.md"
             if show_at_head(idx) is None:
                 issues.append(f"缺少公司 index.md：{idx}")
-            elif not (ROOT / idx).exists() and SECTION_INDEX not in paths:
-                issues.append(f"新公司 {company_dir}，但没改栏目 {SECTION_INDEX} 的 interviewItems")
             if data.get("company") and data["company"] != company_dir:
                 issues.append(f"JSON company={data['company']!r} 与目录 {company_dir!r} 不一致")
 
