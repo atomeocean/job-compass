@@ -1,0 +1,40 @@
+{
+  "company": "lyft",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "匿名用户-Q89XZ",
+    "link": "https://www.1point3acres.com/bbs/thread-1199780-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "direct-apply",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "bachelor",
+    "background": "",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "waitlist",
+    "rounds": [
+      { "roundType": "phone-screen", "rate": null },
+      { "roundType": "coding", "rate": null },
+      { "roundType": "system-design", "rate": null },
+      { "roundType": "behavioral", "rate": null }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-07", "content": "加油，祝 waitlist 能转正。" },
+    { "id": 2, "role": "user", "date": "2026-12-08", "content": "请问楼主面的那个组，我onsite面完2个多星期了都还没有反馈，但是还没有面HM" }
+  ]
+}

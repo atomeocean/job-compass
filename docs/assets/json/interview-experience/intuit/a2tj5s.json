@@ -1,0 +1,40 @@
+{
+  "company": "intuit",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "匿名用户-IEICU",
+    "link": "https://www.1point3acres.com/bbs/thread-1199787-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "senior",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "direct-apply",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "master",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "unknown",
+    "resultNote": "降级到 Software Engineer 2 面",
+    "rounds": [
+      { "roundType": "technical", "rate": 3 }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-07", "content": "自己准备 whiteboard 工具这点挺特别的。" },
+    { "id": 2, "role": "user", "date": "2026-12-07", "content": "感谢分享。inverted index 这题 sd 部分可以顺着讲：写入时异步建索引（标题、标签、字幕分词），按 keyword 分片，posting list 里存 videoId 加权重方便排序；读的时候多个 keyword 取交集再按热度和相关性排，热门词放缓存。follow up 大概率会问更新延迟和分片热点。\n\n自己准备白板的话建议提前把工具摸熟，现场找工具很浪费时间。excalidraw 最省事，想练画图加讲解的话 codemia 也有带白板的 system design 题可以模拟一下。祝顺利！" },
+    { "id": 3, "role": "author", "date": "2026-12-08", "replyTo": 2, "content": "赞！我说的比较浅 但是似乎重点想让我答出inverted index。时间比较紧，感觉主要是high level design然后让我自己看有什么bottleneck 然后自己去deep dive这样子…强调了如果有很多update request要怎么办" },
+    { "id": 4, "role": "author", "date": "2026-12-09", "content": "两天就给结果了 被降级了 认为我可以从software engineer 2 面 我一看levels.fyi给的好少啊 还不如亚麻🙂" }
+  ]
+}

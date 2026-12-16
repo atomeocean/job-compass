@@ -1,0 +1,45 @@
+{
+  "company": "amazon",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "匿名用户-R8RGR",
+    "link": "https://www.1point3acres.com/bbs/thread-1198898-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Development Engineer",
+    "level": "",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "referral",
+    "referralDetails": "内推"
+  },
+  "candidate": {
+    "education": "master",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "rejected",
+    "rounds": [
+      { "roundType": "phone-screen", "rate": null },
+      { "roundType": "onsite", "rate": null },
+      { "roundType": "onsite", "rate": null },
+      { "roundType": "onsite", "rate": null },
+      { "roundType": "onsite", "rate": null }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-01 06:56", "content": "没有考OOD或者OOP吗？" },
+    { "id": 2, "role": "author", "date": "2026-12-03 04:06", "replyTo": 1, "content": "没有 这是L5" },
+    { "id": 3, "role": "user", "date": "2026-12-03 04:37", "content": "sd考的有点难 是我的错觉吗？\n还是现在l5这些就是基本要求？" },
+    { "id": 4, "role": "author", "date": "2026-12-03 16:37", "replyTo": 3, "content": "对现在即使是mid level，对SD的要求都挺高的" },
+    { "id": 5, "role": "user", "date": "2026-12-03 21:09", "replyTo": 4, "content": "l5就是sde2吧lz。居然都这么难的嘛" },
+    { "id": 6, "role": "user", "date": "2026-12-04", "replyTo": 4, "content": "好的。可能每个组考的不一样，我看有其他面经L5是OOD +SD+coding" }
+  ]
+}

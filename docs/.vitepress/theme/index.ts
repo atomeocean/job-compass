@@ -3,21 +3,21 @@ import ElementPlus, { ID_INJECTION_KEY } from 'element-plus'
 import * as ElementPlusIconsVue from "@element-plus/icons-vue";
 import 'element-plus/dist/index.css'
 import './style/brand-colors.css'
-import StaffingCompanyTable from "./components/StaffingCompanyTable.vue";
-import DirectoryOverview from "./components/DirectoryOverview.vue";
-import JobPostingTable from "./components/JobPostingTable.vue";
-import DirectHireCompanyTable from "./components/DirectHireCompanyTable.vue";
-import ReferenceSource from "./components/ReferenceSource.vue";
-import DocTitleMeta from "./components/siteStatistic/DocTitleMeta.vue";
+import StaffingCompanyTable from "@ao-components/StaffingCompanyTable.vue";
+import DirectoryOverview from "@ao-components/DirectoryOverview.vue";
+import JobPostingTable from "@ao-components/JobPostingTable.vue";
+import DirectHireCompanyTable from "@ao-components/DirectHireCompanyTable.vue";
+import ReferenceSource from "@ao-components/ReferenceSource.vue";
+import DocTitleMeta from "@ao-components/siteStatistic/DocTitleMeta.vue";
 import Giscus from "@ao-components/Giscus";
-import InterviewDetail from "./components/InterviewDetail.vue";
+import InterviewDetail from "@ao-components/InterviewDetail.vue";
 import { h } from 'vue';
 import {
   InjectionKey,
   NolebaseGitChangelogPlugin
 } from '@nolebase/vitepress-plugin-git-changelog/client';
 import '@nolebase/vitepress-plugin-git-changelog/client/style.css'
-import ContributorWrapper from "./components/ContributorWrapper.vue";
+import ContributorWrapper from "@ao-components/ContributorWrapper.vue";
 import {
   NolebaseInlineLinkPreviewPlugin
 } from "@nolebase/vitepress-plugin-inline-link-preview/client";

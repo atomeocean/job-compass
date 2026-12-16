@@ -5,7 +5,7 @@
  */
 import { computed, ref } from 'vue'
 import { formatLevel, formatResult, levelGroup, type LevelGroup } from '@ao-utils/interviewFormat'
-import type { LatestReport } from '../../data/siteStats.data'
+import type { LatestReport } from '@ao-data/siteStats.data'
 
 const props = withDefaults(
   defineProps<{

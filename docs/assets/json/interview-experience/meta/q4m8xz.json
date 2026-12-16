@@ -1,0 +1,43 @@
+{
+  "company": "meta",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "尴尬的春卷",
+    "link": "https://www.1point3acres.com/bbs/thread-1199832-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "intern",
+    "jobType": "internship"
+  },
+  "applicationSource": {
+    "channel": "referral",
+    "referralDetails": "内推"
+  },
+  "candidate": {
+    "education": "phd",
+    "background": "",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "2026-12-07",
+    "result": "unknown",
+    "rounds": [
+      { "roundType": "oa", "rate": 2 }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-08", "content": "现在居然还给这种OA题吗？这种LC题型完全没有存在意义，一个AI就秒了..." },
+    { "id": 2, "role": "author", "date": "2026-12-08", "replyTo": 1, "content": "可能是他们还没更新吧... 其它厂的OA好像也是要考LC的" },
+    { "id": 3, "role": "user", "date": "2026-12-08", "content": "请问是master sde intern吗？oa有摄像头吗？" },
+    { "id": 4, "role": "user", "date": "2026-12-08", "content": "请问四道题一共限时多久？" },
+    { "id": 5, "role": "author", "date": "2026-12-08", "replyTo": 3, "content": "OA有摄像头的， 不知道算不算master sde intern" },
+    { "id": 6, "role": "author", "date": "2026-12-08", "replyTo": 4, "content": "70mins" },
+    { "id": 7, "role": "user", "date": "2026-12-08", "replyTo": 5, "content": "Phd ？ 已加大米，谢谢☺️" },
+    { "id": 8, "role": "author", "date": "2026-12-09", "replyTo": 7, "content": "是PhD intern 感谢感谢" }
+  ]
+}

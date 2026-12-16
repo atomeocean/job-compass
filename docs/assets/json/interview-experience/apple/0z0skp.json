@@ -1,0 +1,45 @@
+{
+  "company": "apple",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "匿名用户-XQR42",
+    "link": "https://www.1point3acres.com/bbs/thread-1198153-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Machine Learning Engineer (Agentic AI)",
+    "level": "",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "recruiter",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "master",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "rejected",
+    "rounds": [
+      { "roundType": "hiring-manager", "rate": null },
+      { "roundType": "onsite", "rate": null },
+      { "roundType": "onsite", "rate": null },
+      { "roundType": "onsite", "rate": null },
+      { "roundType": "onsite", "rate": null }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-11-25 00:26", "content": "请问 HM 那轮主要聊了什么啊？" },
+    { "id": 2, "role": "author", "date": "2026-11-25 20:23", "replyTo": 1, "content": "简历项目 + 一个随便聊的系统设计。发现老哥你把我最近帖子都回了一遍。" },
+    { "id": 3, "role": "user", "date": "2026-11-25 22:33", "content": "感觉答得都好好，竟然还是挂了" },
+    { "id": 4, "role": "user", "date": "2026-12-10 22:13", "content": "谢谢楼主分享，请问一下是哪个组？大体timeline是什么？已经加米，谢谢" },
+    { "id": 5, "role": "author", "date": "2026-12-10 22:49", "replyTo": 4, "content": "VCV。海投之后先是recruiter联系我。之后HM面和Onsite安排都很快，总共一个月的样子。据信也是一周之内发。" },
+    { "id": 6, "role": "user", "date": "2026-12-10 23:03", "replyTo": 5, "content": "非常感谢回复，祝一切顺利" }
+  ]
+}
