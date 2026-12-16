@@ -1,7 +1,7 @@
 ---
 title: Brex
 createdDate: 2026-12-01
-lastUpdated: 2026-12-01
+lastUpdated: 2026-12-16
 ---
 # Brex Inc.
 
