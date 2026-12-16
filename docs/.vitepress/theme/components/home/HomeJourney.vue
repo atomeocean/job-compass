@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /** 中文首页「按求职阶段」：四个阶段，每段列出对应栏目；篇数来自 siteStats.data.ts */
-import type { SiteStats } from '../../data/siteStats.data'
+import type { SiteStats } from '@ao-data/siteStats.data'
 
 const props = defineProps<{ stats: SiteStats }>()
 const { stats } = props

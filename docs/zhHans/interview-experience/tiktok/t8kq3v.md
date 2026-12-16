@@ -2,6 +2,8 @@
 title: TikTok SDE 多组面试经验
 description: TikTok SDE 多组面试经验
 outline: deep
+createdDate: 2026-12-16
+lastUpdated: 2026-12-16
 ---
 # TikTok SDE 多组面试经验
 

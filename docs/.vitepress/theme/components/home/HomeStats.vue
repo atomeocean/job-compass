@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { HomeLocale } from '@ao-types/homeTypes'
-import type { GitActivity, SiteStats } from '../../data/siteStats.data'
+import type { GitActivity, SiteStats } from '@ao-data/siteStats.data'
 import { BUSUANZI_IDS, useBusuanziCounts } from '@ao-composables/useBusuanzi'
 
 const props = withDefaults(defineProps<{ stats: SiteStats; locale?: HomeLocale }>(), { locale: 'en' })
