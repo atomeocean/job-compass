@@ -101,7 +101,7 @@ read it yourself before adding or editing files there:
 - Use `<script setup lang="ts">`; declare props explicitly with types.
 - Keep components single-responsibility and presentational; no complex business logic inside.
 - Import theme code through the `@ao-` aliases (`@ao-components`, `@ao-utils`, `@ao-types`,
-  `@ao-composables`, `@ao-constants`, `@ao-theme`).
+  `@ao-composables`, `@ao-constants`, `@ao-theme`, `@ao-data`, `@ao-assets`).
 - **There are SSR + SPA-navigation traps in this theme that `npm run docs:build` does not
   catch.** Before touching anything under `docs/.vitepress/theme/`, read
   [its CLAUDE.md](docs/.vitepress/theme/CLAUDE.md), and test with `npm run docs:dev` while

@@ -6,7 +6,7 @@
  */
 import { ref } from 'vue'
 import { getEmployees } from '@ao-utils/team'
-import { data as stats } from '../../data/siteStats.data'
+import { data as stats } from '@ao-data/siteStats.data'
 import HomeHero from './HomeHero.vue'
 import HomeCompanyGrid from './HomeCompanyGrid.vue'
 import HomeStats from './HomeStats.vue'

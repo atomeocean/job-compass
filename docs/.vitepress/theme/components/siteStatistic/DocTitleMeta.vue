@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { countTransK, formatDate } from "../../utils/util";
+import { countTransK, formatDate } from "@ao-utils/util";
 import { useData } from "vitepress";
 import { BUSUANZI_IDS, useBusuanziCounts } from "@ao-composables/useBusuanzi";
 

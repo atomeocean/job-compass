@@ -7,6 +7,7 @@
     "types": ["vite/client", "node"],
     "allowSyntheticDefaultImports": true,
     "allowImportingTsExtensions": true,
+    "noEmit": true,
     "baseUrl": ".",
     "paths": {
       "@ao-types/*": ["docs/.vitepress/theme/types/*"],
@@ -14,13 +15,16 @@
       "@ao-components/*": ["docs/.vitepress/theme/components/*"],
       "@ao-utils/*": ["docs/.vitepress/theme/utils/*"],
       "@ao-composables/*": ["docs/.vitepress/theme/composables/*"],
-      "@ao-constants/*": ["docs/.vitepress/theme/constants/*"]
+      "@ao-constants/*": ["docs/.vitepress/theme/constants/*"],
+      "@ao-data/*": ["docs/.vitepress/theme/data/*"],
+      "@ao-assets/*": ["docs/assets/*"]
     },
 
     "lib": ["ESNext", "DOM"]
   },
   "include": [
     "docs/.vitepress/**/*.ts",
+    "docs/.vitepress/**/*.d.ts",
     "docs/.vitepress/**/*.vue",
     "docs/**/*.md",
     "**/*.vue",
