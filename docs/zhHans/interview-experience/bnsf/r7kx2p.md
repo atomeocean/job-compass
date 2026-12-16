@@ -2,6 +2,8 @@
 title: bnsf 终面
 description: BNSF Railway Software Engineer Onsite 终面经验
 outline: deep
+createdDate: 2026-12-16
+lastUpdated: 2026-12-16
 ---
 # BNSF Railway Software Engineer Onsite 终面经验
 
