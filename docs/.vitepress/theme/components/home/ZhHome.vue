@@ -6,7 +6,7 @@
  * 分段共用的版式在 home-page.scss。
  */
 import { ref } from 'vue'
-import { data as stats } from '../../data/siteStats.data'
+import { data as stats } from '@ao-data/siteStats.data'
 import HomeHero from './HomeHero.vue'
 import HomeCompanyGrid from './HomeCompanyGrid.vue'
 import HomeLatestReports from './HomeLatestReports.vue'

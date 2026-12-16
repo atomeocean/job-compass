@@ -2,7 +2,7 @@
 // 每一步都对应仓库里真实存在的流程：面经 JSON schema、sourceType + ReferenceSource、
 // PR 审批、validate-json 和 pr-docs-build 两个 workflow。改流程时同步改这里的文案
 import type { HomeLocale } from '@ao-types/homeTypes'
-import type { SiteStats } from '../../data/siteStats.data'
+import type { SiteStats } from '@ao-data/siteStats.data'
 
 const props = withDefaults(defineProps<{ locale?: HomeLocale; stats?: SiteStats }>(), { locale: 'en' })
 

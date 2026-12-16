@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { Search } from '@element-plus/icons-vue'
 import type { HomeLocale } from '@ao-types/homeTypes'
-import type { GitActivity, SiteStats } from '../../data/siteStats.data'
+import type { GitActivity, SiteStats } from '@ao-data/siteStats.data'
 
 const props = withDefaults(defineProps<{ stats: SiteStats; locale?: HomeLocale }>(), { locale: 'en' })
 // 搜索词：只筛选下方的公司网格，全文搜索仍走导航栏的站内搜索

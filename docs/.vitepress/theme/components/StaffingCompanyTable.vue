@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, onMounted, computed } from 'vue';
-import {formatAddress} from "../utils/util.ts";
-import type { StaffingCompany } from "../types/staffingCompanyTypes.ts";
+import {formatAddress} from "@ao-utils/util.ts";
+import type { StaffingCompany } from "@ao-types/staffingCompanyTypes.ts";
 
 // 定义 props，只接收文件名
 const props = defineProps({

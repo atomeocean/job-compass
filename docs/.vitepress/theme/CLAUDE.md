@@ -46,12 +46,15 @@ adds a new author page, add a line there. Everyone else falls back to their GitH
 Defined in [alias.ts](../alias.ts) and mirrored in `tsconfig.json`. Use them instead of long
 relative paths:
 
-`@ao-components` · `@ao-composables` · `@ao-types` · `@ao-utils` · `@ao-constants` · `@ao-theme`
+`@ao-components` · `@ao-composables` · `@ao-types` · `@ao-utils` · `@ao-constants` · `@ao-theme` ·
+`@ao-data` (`theme/data/`) · `@ao-assets` (`docs/assets/`)
 
-Note that `interviewData.ts` currently uses a relative `import.meta.glob` path
-(`'../../../assets/json/...'`) because the glob pattern is resolved by Vite at build time
-against the file's own location — aliases do not work inside `import.meta.glob`. Same reason
-the table components use root-absolute glob patterns like `/zhHans/job-postings/*/data/*.json`.
+Aliases only exist inside Vite. Code that `config.ts` or a data loader pulls in (`interviewNav.ts`,
+`siteStats.data.ts`, `constants/aiContributors.ts`, `constants/communityContributors.ts`) is
+bundled separately and keeps relative paths. So do `interviewSchema.ts` / `interviewEnums.ts`
+(see below).
+
+Don't use aliases in `import.meta.glob` patterns — see [Loading JSON content](#loading-json-content).
 
 ## 面经 JSON: enums, schema, types
 
@@ -200,14 +203,26 @@ always verify with `npm run docs:dev` and click between pages before declaring d
 Content JSON is pulled in with `import.meta.glob`, which is **statically analyzed** — the
 pattern must be a literal, and only files matching it are bundled. A path built at runtime
 that falls outside the pattern resolves to `undefined` and the component renders nothing.
-When changing where content JSON lives, update the glob pattern in the same commit:
+When changing where content JSON lives, update the glob pattern in the same commit.
+
+Write every glob pattern root-absolute (`/` = `docs/`), and build the lookup key the same way, so
+the pattern and the key read alike — the convention logbook and Internal use too:
+
+```ts
+const jsonModules = import.meta.glob('/assets/json/interview-experience/**/*.json')
+const key = `/assets/json/interview-experience/${pathSuffix}.json`
+```
+
+Vite does resolve `@ao-` aliases in a pattern, but the keys it returns are root-absolute
+(`/assets/...`), not `@ao-assets/...`, so a key written with the alias misses silently. A relative
+pattern (`../../../`) gives keys relative to the file, which break when the file moves.
 
 | Component | Pattern |
 |---|---|
 | `JobPostingTable` | `/zhHans/job-postings/*/data/*.json` (one company level only) |
 | `DirectHireCompanyTable` | `/zhHans/direct-hire-company/**/*.json` |
 | `StaffingCompanyTable` | `/zhHans/staffing-company/data/*.json` (flat) |
-| `utils/interviewData.ts` | `../../../assets/json/interview-experience/**/*.json` |
+| `utils/interviewData.ts` | `/assets/json/interview-experience/**/*.json` |
 
 Each of these normalizes a missing `.json` suffix before lookup, so both `"iqvia"` and
 `"iqvia.json"` work — but the per-directory conventions differ, so match the neighbouring

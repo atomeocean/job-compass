@@ -7,7 +7,7 @@
 import { computed } from 'vue'
 import { useData, useRoute } from 'vitepress'
 import { EN_ONLY_PATHS, FOOTER_COLUMNS, FOOTER_LEGAL, FOOTER_PLATFORMS } from '@ao-constants/footerLinks'
-import { data as stats } from '../data/siteStats.data'
+import { data as stats } from '@ao-data/siteStats.data'
 
 // vitepress-i18n 把中文的 localeIndex 映射成 'root'，只能判断 'en'
 const { localeIndex } = useData()

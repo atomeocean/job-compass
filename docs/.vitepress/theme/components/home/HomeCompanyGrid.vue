@@ -2,7 +2,7 @@
 import { computed, ref } from 'vue'
 import type { HomeLocale } from '@ao-types/homeTypes'
 import { companyMatches } from '@ao-utils/companyMatch'
-import type { CompanyStat } from '../../data/siteStats.data'
+import type { CompanyStat } from '@ao-data/siteStats.data'
 
 const props = withDefaults(
   defineProps<{
