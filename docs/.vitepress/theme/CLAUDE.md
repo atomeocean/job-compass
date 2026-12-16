@@ -18,7 +18,8 @@ theme/
                   interviewFormat.ts, referenceSource.ts, team.ts, util.ts)
   constants/      aiContributors.ts, communityContributors.ts, logbookAuthors.ts,
                   teamMembers.ts, companyNames.ts, footerLinks.ts, interviewEnums.ts
-  data/           siteStats.data.ts — build-time data loader for both homepages
+  data/           build-time data loaders: siteStats.data.ts for both homepages,
+                  interviewIndex.data.ts for the 面经 section page's company list
   style/          brand-colors.css — Atomeocean blues (--ao-blue-*), mirrored from logbook
 ```
 
