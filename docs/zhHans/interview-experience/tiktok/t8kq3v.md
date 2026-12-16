@@ -1,9 +1,9 @@
 ---
-title: SDE面经
-description: TikTok SDE 技术电面面试经验
+title: TikTok SDE 多组面试经验
+description: TikTok SDE 多组面试经验
 outline: deep
 ---
-# TikTok SDE 技术电面面试经验
+# TikTok SDE 多组面试经验
 
 <InterviewDetail />
 
