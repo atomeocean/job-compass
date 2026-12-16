@@ -1,7 +1,7 @@
 ---
 title: 面试经验
 createdDate: 2025-08-05
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 layout: page
 sidebar: false
 ---
@@ -9,7 +9,6 @@ sidebar: false
 import InterviewExperienceList from '@ao-components/InterviewExperienceList.vue'
 // 公司列表在构建时由各公司目录的面经算出，新增面经或新公司都不用改这里
 import { data as interviewItems } from '@ao-theme/data/interviewIndex.data'
-
 
 const totalArticles = interviewItems.reduce((sum, i) => sum + i.articleCount, 0)
 const latestUpdate = interviewItems.map(i => i.lastUpdated).sort().at(-1)
