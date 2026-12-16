@@ -2,6 +2,8 @@
 title: Principal Onsite Coding
 description: Roblox Principal Software Engineer Onsite Coding面试经验
 outline: deep
+createdDate: 2026-12-16
+lastUpdated: 2026-12-16
 ---
 # Roblox Principal Software Engineer Onsite Coding面试经验
 
