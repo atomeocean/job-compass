@@ -23,7 +23,8 @@
   },
   "interview": {
     "date": "",
-    "result": "pass",
+    "result": "pending",
+    "resultNote": "debrief通过了，但是需要 hiring committee review",
     "rounds": [
       { "roundType": "onsite", "rate": 2 }
     ]
