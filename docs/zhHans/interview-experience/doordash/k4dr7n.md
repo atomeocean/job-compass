@@ -2,6 +2,8 @@
 title: SDE 全套过境
 description: DoorDash Software Engineer Onsite面试经验
 outline: deep
+createdDate: 2026-12-17
+lastUpdated: 2026-12-17
 ---
 # DoorDash Software Engineer Onsite面试经验
 
