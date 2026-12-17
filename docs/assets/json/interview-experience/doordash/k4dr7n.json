@@ -1,0 +1,43 @@
+{
+  "company": "doordash",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "pomichang",
+    "link": "https://www.1point3acres.com/bbs/thread-1199997-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "recruiter",
+    "referralDetails": "猎头"
+  },
+  "candidate": {
+    "education": "master",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "pass",
+    "rounds": [
+      { "roundType": "coding", "rate": null },
+      { "roundType": "onsite", "rate": null }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-09", "content": "楼主match的哪个组呀" },
+    { "id": 2, "role": "user", "date": "2026-12-10", "content": "牛啊" },
+    { "id": 3, "role": "user", "date": "2026-12-10", "content": "恭喜楼主！想问下debugging轮大概有几个bug？都是和什么有关呢？已加米！" },
+    { "id": 4, "role": "author", "date": "2026-12-10", "replyTo": 1, "content": "Ads zszszs" },
+    { "id": 5, "role": "author", "date": "2026-12-10", "replyTo": 3, "content": "没记错应该有 6 个 failed tests，应该是 5 个 bugs\n大多是一些简单的逻辑错误：\n1. 订单编号会重复：修改 id 生成逻辑即可\n2. 当 restaurant re-register 时会换掉原本的 restaurant object 导致订单流失\n3. 因为 hard coded 导致餐点价格算错，这个挺明显的\n4. 系统愈跑愈慢：原逻辑是会扫所有订单，包含可取餐的状态。将 \"可取餐\" 排除掉即可\n最后一个不记得了" },
+    { "id": 6, "role": "user", "date": "2026-12-13", "content": "附加分。他们花了多长时间才公布最终决定。以及他们的级别。" },
+    { "id": 7, "role": "user", "date": "2026-12-15 18:17", "content": "请问team match用了多久呢" }
+  ]
+}
