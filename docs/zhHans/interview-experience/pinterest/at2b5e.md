@@ -2,6 +2,8 @@
 title: MLE 店面
 description: Pinterest MLE 电面面试经验
 outline: deep
+createdDate: 2026-12-17
+lastUpdated: 2026-12-17
 ---
 # Pinterest MLE 电面面试经验
 
