@@ -1,0 +1,57 @@
+{
+  "company": "linkedin",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "hyperair",
+    "link": "https://www.1point3acres.com/bbs/thread-1200039-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Machine Learning Engineer",
+    "level": "staff",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "recruiter",
+    "referralDetails": "猎头"
+  },
+  "candidate": {
+    "education": "master",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "rejected",
+    "rounds": [
+      { "roundType": "coding", "rate": null },
+      { "roundType": "technical", "rate": 4 },
+      { "roundType": "coding", "rate": null },
+      { "roundType": "system-design", "rate": null },
+      { "roundType": "hiring-manager", "rate": null }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-09", "content": "system design round - 混乱没事，主要是答到采分点就可以，LinkedIn内部升上来的staff确实不少一言难尽的，system design主要就听你有没有答到他们预想的采分点（词汇），深入交流是没有必要也做不到的。\npay band staff ML track可以要到接近700K excluding sign on 如果你有competing offer的话。" },
+    { "id": 2, "role": "user", "date": "2026-12-09", "content": "请问楼主final rounds结束之后大概多久收到的面试结果呀？" },
+    { "id": 3, "role": "user", "date": "2026-12-09", "replyTo": 2, "content": "同在等，这周二面完，请问你也在等吗" },
+    { "id": 4, "role": "user", "date": "2026-12-10", "content": "加油，谢谢分享这么详细的面经。" },
+    { "id": 5, "role": "user", "date": "2026-12-10", "replyTo": 3, "content": "我final rounds都一个多月了还没结果，估计都得等到明年才能有结果了，哎" },
+    { "id": 6, "role": "user", "date": "2026-12-10", "replyTo": 5, "content": "这个应该是默剧了 Moveon把 一般过的一周内就有消息了" },
+    { "id": 7, "role": "user", "date": "2026-12-10", "replyTo": 5, "content": "啊？？这不正常吧" },
+    { "id": 8, "role": "user", "date": "2026-12-10", "replyTo": 5, "content": "我也是一个多月了没有结果，不知道是不是被养鱼了" },
+    { "id": 9, "role": "user", "date": "2026-12-10", "replyTo": 8, "content": "你有找hr follow up吗？" },
+    { "id": 10, "role": "user", "date": "2026-12-10", "replyTo": 9, "content": "有" },
+    { "id": 11, "role": "user", "date": "2026-12-10", "replyTo": 1, "content": "请问一下层主，我的sd也是乱的一团糟。第一分钟开始就是deep dive q&a了，面试官完全不让画图，问了两遍都是直接deep dive，第45分钟问第三次才让画。。。。" },
+    { "id": 12, "role": "user", "date": "2026-12-10", "replyTo": 11, "content": "这有点过分了，不画图怎么deep dive？ 你就直接跟面试官这么说，你是哪个track，app or infra or ML?" },
+    { "id": 13, "role": "user", "date": "2026-12-10", "replyTo": 12, "content": "infra的 没办法，他就是不让。。。。" },
+    { "id": 14, "role": "user", "date": "2026-12-11", "replyTo": 10, "content": "hr怎么给你说呀？我的hr告诉我还没送hiring committee，真的好慢。。。" },
+    { "id": 15, "role": "user", "date": "2026-12-11", "replyTo": 14, "content": "没有hear final decision from host manager" },
+    { "id": 16, "role": "user", "date": "2026-12-11", "replyTo": 1, "content": "对，猎头告诉我能到680。" },
+    { "id": 17, "role": "user", "date": "2026-12-11", "replyTo": 13, "content": "找hr投诉吧，虽然也没用，可以方便后人。" },
+    { "id": 18, "role": "user", "date": "2026-12-14 20:32", "replyTo": 1, "content": "你们还有人面试完之后还在等回复吗？如果没有，花了多长时间？如果没有，已经多久了？" }
+  ]
+}
