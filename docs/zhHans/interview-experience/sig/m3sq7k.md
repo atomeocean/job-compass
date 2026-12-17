@@ -1,5 +1,5 @@
 ---
-title: QR 实习技术电面
+title: SIG QR 实习技术电面
 description: SIG Intern Quant Researcher 技术电面面试经验
 outline: deep
 ---
