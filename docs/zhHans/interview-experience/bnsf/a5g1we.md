@@ -2,6 +2,8 @@
 title: VO 挂经
 description: BNSF Software Engineer Onsite面试经验
 outline: deep
+createdDate: 2026-12-17
+lastUpdated: 2026-12-17
 ---
 # BNSF Software Engineer Onsite面试经验
 
