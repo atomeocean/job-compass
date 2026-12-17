@@ -1,5 +1,5 @@
 ---
-title: 全套过境
+title: SDE 全套过境
 description: DoorDash Software Engineer Onsite面试经验
 outline: deep
 ---
@@ -34,11 +34,13 @@ Bootstrap API，经典面经题。用 Java 写的，全程没耽搁，把主逻�
 **评论区补充**：
 
 没记错应该有 6 个 failed tests，应该是 5 个 bugs
+
 大多是一些简单的逻辑错误：
 1. 订单编号会重复：修改 id 生成逻辑即可
 2. 当 restaurant re-register 时会换掉原本的 restaurant object 导致订单流失
 3. 因为 hard coded 导致餐点价格算错，这个挺明显的
 4. 系统愈跑愈慢：原逻辑是会扫所有订单，包含可取餐的状态。将 "可取餐" 排除掉即可
+
 最后一个不记得了
 
 ## 面试结果反馈
