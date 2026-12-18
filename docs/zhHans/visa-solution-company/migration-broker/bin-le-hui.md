@@ -2,7 +2,7 @@
 title: 滨乐荟
 description: 小红书 id 4377841060
 createdDate: 2026-05-22
-lastUpdated: 2026-11-17
+lastUpdated: 2026-12-18
 outline: deep
 authors:
   - Colton
@@ -12,7 +12,7 @@ relatedArticles:
     category: 中文跟进炒作
 ---
 <script setup>
-import ImageWrapper from '@ao-components/ImageWrapper.vue'
+import { ImageWrapper } from '@atomeocean/vitepress-components'
 </script>
 
 # 滨乐荟美国规划

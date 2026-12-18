@@ -2,10 +2,10 @@
 title: Talenteer USA
 outline: deep
 createdDate: 2024-11-20
-lastUpdated: 2026-11-17
+lastUpdated: 2026-12-18
 ---
 <script setup>
-import ImageWrapper from '@ao-components/ImageWrapper.vue'
+import { ImageWrapper } from '@atomeocean/vitepress-components'
 </script>
 
 # Talenteer USA

@@ -2,10 +2,10 @@
 title: Mercury System, Inc.
 createdDate: 2024-11-19
 outline: deep
-lastUpdated: 2026-11-17
+lastUpdated: 2026-12-18
 ---
 <script setup>
-import ImageWrapper from '@ao-components/ImageWrapper.vue'
+import { ImageWrapper } from '@atomeocean/vitepress-components'
 </script>
 
 # Mercury System, Inc.
