@@ -12,7 +12,7 @@ relatedArticles:
     category: 中文跟进炒作
 ---
 <script setup>
-import ImageWrapper from '@ao-components/ImageWrapper.vue'
+import { ImageWrapper } from '@atomeocean/vitepress-components'
 </script>
 
 # 滨乐荟美国规划

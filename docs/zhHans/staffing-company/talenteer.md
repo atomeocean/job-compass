@@ -5,7 +5,7 @@ createdDate: 2024-11-20
 lastUpdated: 2026-11-17
 ---
 <script setup>
-import ImageWrapper from '@ao-components/ImageWrapper.vue'
+import { ImageWrapper } from '@atomeocean/vitepress-components'
 </script>
 
 # Talenteer USA
