@@ -2,6 +2,8 @@
 title: System Coding Onsite
 description: Rubrik 社招 Software Engineer Onsite面试经验
 outline: deep
+createdDate: 2026-12-18
+lastUpdated: 2026-12-18
 ---
 # Rubrik 社招 Software Engineer Onsite面试经验
 
