@@ -1,9 +1,9 @@
 ---
 title: Robotics 两次挂经
-description: Amazon New Grad 技术电面面试经验
+description: Amazon Robotics New Grad 技术电面面试经验
 outline: deep
 ---
-# Amazon New Grad 技术电面面试经验
+# Amazon Robotics New Grad 技术电面面试经验
 
 <InterviewDetail />
 
@@ -26,13 +26,13 @@ coding是一道简单排序。
 
 coding 是最基础的海岛宝藏graph search。
 
-## 面试结果反馈
-
-两个都是过几天收拒信，没有feedback。
-
 ## 面试体验
 
 面试官人都很好，hr有些业余
+
+## 面试结果反馈
+
+两个都是过几天收拒信，没有feedback。
 
 <ReferenceSource
 :sources="[
