@@ -2,6 +2,8 @@
 title: Robotics 两次挂经
 description: Amazon Robotics New Grad 技术电面面试经验
 outline: deep
+createdDate: 2026-12-18
+lastUpdated: 2026-12-18
 ---
 # Amazon Robotics New Grad 技术电面面试经验
 
