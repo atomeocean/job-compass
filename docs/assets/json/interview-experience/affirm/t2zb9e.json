@@ -30,7 +30,10 @@
     ]
   },
   "highlights": [],
-  "timeline": [],
+  "timeline": [
+    { "date": null, "dateText": "电面后约一周内", "event": "收到 HM 面通知", "type": "schedule" },
+    { "date": null, "event": "HM 面后被拒", "type": "result", "rounds": [2] }
+  ],
   "comments": [
     { "id": 1, "role": "user", "date": "2026-12-13", "content": "电面能过说明coding没问题，hm聊挂确实有点可惜。" },
     { "id": 2, "role": "author", "date": "2026-12-14", "replyTo": 1, "content": "是的 hm是三 有可能有不想招我的因素" },
