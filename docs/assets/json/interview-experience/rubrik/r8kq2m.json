@@ -9,11 +9,11 @@
   "position": {
     "jobPostUrl": null,
     "title": "Software Engineer",
-    "level": "experienced",
+    "level": "",
     "jobType": "full-time"
   },
   "applicationSource": {
-    "channel": "other",
+    "channel": "",
     "referralDetails": ""
   },
   "candidate": {
@@ -23,9 +23,10 @@
   },
   "interview": {
     "date": "",
-    "result": "other",
+    "result": "unknown",
     "rounds": [
-      { "roundType": "onsite", "rate": 5 }
+      { "roundType": "system-design", "rate": null },
+      { "roundType": "coding", "rate": null }
     ]
   },
   "highlights": [],
