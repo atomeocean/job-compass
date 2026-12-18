@@ -87,9 +87,12 @@ error):
 
 ```markdown
 <script setup>
-import ImageWrapper from '@ao-components/ImageWrapper.vue'
+import { ImageWrapper } from '@atomeocean/vitepress-components'
 </script>
 ```
+
+`ImageWrapper` comes from the npm package `@atomeocean/vitepress-components`; the others are in
+`components/` and are imported through `@ao-components`.
 
 `StaffingCompanyInformation`, `StaffingCompanyRecruiterTable`, `TimelineComponent` and
 `siteStatistic/SiteViewStatistic` are not registered and no page uses them.
