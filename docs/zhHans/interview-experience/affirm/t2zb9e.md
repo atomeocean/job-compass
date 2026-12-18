@@ -2,6 +2,8 @@
 title: affirm mle 电面
 description: Affirm Machine Learning Engineer 电面面试经验
 outline: deep
+createdDate: 2026-12-18
+lastUpdated: 2026-12-18
 ---
 # Affirm Machine Learning Engineer 电面面试经验
 
