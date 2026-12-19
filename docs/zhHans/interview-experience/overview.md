@@ -1,8 +1,9 @@
 ---
 title: 目录概述
 description: 本页介绍当前目录下的所有Markdown文件及其简要说明。
-lastUpdated: 2026-11-18
+lastUpdated: 2026-12-19
 ---
+
 <script setup>
 const overviewItems = [
   {
@@ -41,16 +42,30 @@ const overviewItems = [
     "kind": "folder"
   },
   {
+    "title": "Atlassian",
+    "description": "Atlassian 面试经验分享",
+    "href": "./atlassian/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
     "title": "Bethesda Game Studios",
-    "description": "该文件主要介绍 Bethesda Game Studios 的相关内容。",
+    "description": "游戏工作室面试分享",
     "href": "./bethesda-game-studios/index.md",
     "order": 0,
     "kind": "folder"
   },
   {
     "title": "Bloomberg",
-    "description": "该文件主要介绍 Bloomberg 的相关内容。",
+    "description": "Bloomberg 面试经验分享",
     "href": "./bloomberg/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
+    "title": "BNSF Railway",
+    "description": "BNSF Railway 面试经验分享",
+    "href": "./bnsf/index.md",
     "order": 0,
     "kind": "folder"
   },
@@ -63,7 +78,7 @@ const overviewItems = [
   },
   {
     "title": "ByteDance",
-    "description": "该文件主要介绍 ByteDance 的相关内容。",
+    "description": "SDE NG 多轮面经",
     "href": "./bytedance/index.md",
     "order": 0,
     "kind": "folder"
@@ -90,8 +105,22 @@ const overviewItems = [
     "kind": "folder"
   },
   {
+    "title": "Confluent",
+    "description": "Confluent 面试经验分享",
+    "href": "./confluent/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
+    "title": "Cresta",
+    "description": "Cresta 面试经验分享",
+    "href": "./cresta/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
     "title": "Databricks",
-    "description": "该文件主要介绍 Databricks 的相关内容。",
+    "description": "SWE Intern VO 面经",
     "href": "./databricks/index.md",
     "order": 0,
     "kind": "folder"
@@ -112,7 +141,7 @@ const overviewItems = [
   },
   {
     "title": "DoorDash",
-    "description": "该文件主要介绍 DoorDash 的相关内容。",
+    "description": "电面与面试流程",
     "href": "./doordash/index.md",
     "order": 0,
     "kind": "folder"
@@ -153,8 +182,15 @@ const overviewItems = [
     "kind": "folder"
   },
   {
+    "title": "Handshake",
+    "description": "Handshake 面试经验分享",
+    "href": "./handshake/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
     "title": "ICBC",
-    "description": "该文件主要介绍 ICBC 的相关内容。",
+    "description": "Model 岗位面经",
     "href": "./icbc/index.md",
     "order": 0,
     "kind": "folder"
@@ -167,6 +203,13 @@ const overviewItems = [
     "kind": "folder"
   },
   {
+    "title": "Intuit",
+    "description": "Intuit 面试经验分享",
+    "href": "./intuit/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
     "title": "LinkedIn",
     "description": "LinkedIn 面试经验分享",
     "href": "./linkedin/index.md",
@@ -174,8 +217,22 @@ const overviewItems = [
     "kind": "folder"
   },
   {
+    "title": "Lyft",
+    "description": "Lyft 面试经验分享",
+    "href": "./lyft/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
+    "title": "MathWorks",
+    "description": "MathWorks 面试经验分享",
+    "href": "./mathworks/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
     "title": "Meta",
-    "description": "该文件主要介绍 Meta 的相关内容。",
+    "description": "Meta 面试经验分享",
     "href": "./meta/index.md",
     "order": 0,
     "kind": "folder"
@@ -188,6 +245,13 @@ const overviewItems = [
     "kind": "folder"
   },
   {
+    "title": "Millennium Management",
+    "description": "Millennium Management 面试经验分享",
+    "href": "./millennium-management/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
     "title": "MongoDB",
     "description": "MongoDB 面试经验分享",
     "href": "./mongodb/index.md",
@@ -196,14 +260,28 @@ const overviewItems = [
   },
   {
     "title": "Netflix",
-    "description": "该文件主要介绍 Netflix 的相关内容。",
+    "description": "HR Screening 与技术面",
     "href": "./netflix/index.md",
     "order": 0,
     "kind": "folder"
   },
   {
+    "title": "NewsBreak",
+    "description": "NewsBreak 面试经验分享",
+    "href": "./newsbreak/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
+    "title": "NexHealth",
+    "description": "NexHealth 面试经验分享",
+    "href": "./nexhealth/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
     "title": "Nomura",
-    "description": "该文件主要介绍 Nomura 的相关内容。",
+    "description": "Risk Analyst 面经",
     "href": "./nomura/index.md",
     "order": 0,
     "kind": "folder"
@@ -217,7 +295,7 @@ const overviewItems = [
   },
   {
     "title": "Nuro",
-    "description": "该文件主要介绍 Nuro 的相关内容。",
+    "description": "Nuro面经",
     "href": "./nuro/index.md",
     "order": 0,
     "kind": "folder"
@@ -244,6 +322,13 @@ const overviewItems = [
     "kind": "folder"
   },
   {
+    "title": "Pinterest",
+    "description": "Pinterest 面试经验分享",
+    "href": "./pinterest/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
     "title": "Quora",
     "description": "Quora面试经验分享",
     "href": "./quora/index.md",
@@ -252,7 +337,7 @@ const overviewItems = [
   },
   {
     "title": "Rednote",
-    "description": "该文件主要介绍 Rednote 的相关内容。",
+    "description": "纽约岗位面经",
     "href": "./rednote/index.md",
     "order": 0,
     "kind": "folder"
@@ -272,9 +357,30 @@ const overviewItems = [
     "kind": "folder"
   },
   {
+    "title": "Roblox",
+    "description": "Roblox 面试经验分享",
+    "href": "./roblox/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
+    "title": "Rubrik",
+    "description": "Rubrik 面试经验分享",
+    "href": "./rubrik/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
     "title": "Salesforce",
     "description": "Salesforce 面试经验分享",
     "href": "./salesforce/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
+    "title": "Shopify",
+    "description": "Shopify 面试经验分享",
+    "href": "./shopify/index.md",
     "order": 0,
     "kind": "folder"
   },
@@ -287,7 +393,7 @@ const overviewItems = [
   },
   {
     "title": "SMBC",
-    "description": "该文件主要介绍 SMBC 的相关内容。",
+    "description": "Model Validation 面经",
     "href": "./smbc/index.md",
     "order": 0,
     "kind": "folder"
@@ -301,7 +407,7 @@ const overviewItems = [
   },
   {
     "title": "Snowflake",
-    "description": "该文件主要介绍 Snowflake 的相关内容。",
+    "description": "SWE 技术电面经验",
     "href": "./snowflake/index.md",
     "order": 0,
     "kind": "folder"
@@ -357,7 +463,7 @@ const overviewItems = [
   },
   {
     "title": "Whatnot",
-    "description": "该文件主要介绍 Whatnot 的相关内容。",
+    "description": "SDE Video Interview 面经",
     "href": "./whatnot/index.md",
     "order": 0,
     "kind": "folder"
@@ -370,8 +476,15 @@ const overviewItems = [
     "kind": "folder"
   },
   {
+    "title": "Yahoo",
+    "description": "Yahoo 面试经验分享",
+    "href": "./yahoo/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
     "title": "被折叠",
-    "description": "该文件主要介绍 被折叠 的相关内容。",
+    "description": "Palantir 等被折叠公司条目",
     "href": "./folded-entry/index.md",
     "order": 0,
     "kind": "folder"
