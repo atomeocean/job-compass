@@ -1,9 +1,9 @@
 ---
 title: SDE2 OA + VO 四轮
-description: Amazon SDE2 Software Development Engineer Onsite 四轮面试经验
+description: Amazon SDE2 Onsite 四轮面试经验
 outline: deep
 ---
-# Amazon SDE2 Software Development Engineer Onsite 四轮面试经验
+# Amazon SDE2 Onsite 四轮面试经验
 
 <InterviewDetail />
 
@@ -11,7 +11,7 @@ outline: deep
 
 ### OA 1
 
-1. DSA 算法题，类似 [https://leetcode.com/discuss/post/8559670/amazon-oa-question-by-anonymous_user-o5e1/](https://leetcode.com/discuss/post/8559670/amazon-oa-question-by-anonymous_user-o5e1/)
+1. DSA 算法题，类似 [Amazon OA Question](https://leetcode.com/discuss/post/8559670/amazon-oa-question-by-anonymous_user-o5e1/)
 2. 一道关于 Spring Boot 代码仓库（springboot code repository）的题目。
 
 ### OA 2：Coding + Leadership Principles
