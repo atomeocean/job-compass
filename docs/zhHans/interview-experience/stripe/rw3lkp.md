@@ -2,6 +2,8 @@
 title: 软件工程师电面与 VO 面经
 description: Stripe 软件工程师电面与 VO 面经
 outline: deep
+createdDate: 2026-12-22
+lastUpdated: 2026-12-22
 ---
 # Stripe 软件工程师电面与 VO 面经
 
