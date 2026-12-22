@@ -2,6 +2,8 @@
 title: 电面 coding + SD
 description: Decagon Senior Software Engineer 技术电面面试经验
 outline: deep
+createdDate: 2026-12-22
+lastUpdated: 2026-12-22
 ---
 # Decagon Senior Software Engineer 技术电面面试经验
 
