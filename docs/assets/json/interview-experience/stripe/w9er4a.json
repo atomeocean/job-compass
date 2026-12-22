@@ -1,0 +1,37 @@
+{
+  "company": "stripe",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "zhcc100",
+    "link": "https://www.1point3acres.com/bbs/thread-1200274-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "new-grad",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "direct-apply",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "master",
+    "background": "应届毕业生",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "unknown",
+    "rounds": [
+      { "roundType": "oa", "rate": null },
+      { "roundType": "phone-screen", "rate": 3 }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-11", "content": "感谢分享" }
+  ]
+}
