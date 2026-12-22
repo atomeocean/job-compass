@@ -2,6 +2,8 @@
 title: Airbnb 社招 OA
 description: Airbnb 社招 Software Engineer OA面试经验
 outline: deep
+createdDate: 2026-12-22
+lastUpdated: 2026-12-22
 ---
 # Airbnb 社招 Software Engineer OA面试经验
 
