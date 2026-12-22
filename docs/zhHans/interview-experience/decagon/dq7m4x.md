@@ -13,11 +13,11 @@ outline: deep
 
 ### Coding
 
-coding 是 [https://www.1point3acres.com/bbs/thread-1183585-1-1.html](https://www.1point3acres.com/bbs/thread-1183585-1-1.html)
+coding 是 [题目见该帖](https://www.1point3acres.com/bbs/thread-1183585-1-1.html)
 
 ### System Design
 
-SD 是 [https://www.1point3acres.com/bbs/thread-1194451-1-1.html](https://www.1point3acres.com/bbs/thread-1194451-1-1.html) ，重点是 data schema 和 api design，最后虚空表演讲了点系统设计，比如如何处理 concurrent editing
+SD 是 [题目见该帖](https://www.1point3acres.com/bbs/thread-1194451-1-1.html) ，重点是 data schema 和 api design，最后虚空表演讲了点系统设计，比如如何处理 concurrent editing
 
 Design a rule management system that allows customers to configure behavioral rules for AI agents, such as "Be polite," "Keep responses under three sentences," or "Avoid political discussions."
 
