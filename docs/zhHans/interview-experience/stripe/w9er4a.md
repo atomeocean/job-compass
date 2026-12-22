@@ -2,6 +2,8 @@
 title: NG 面经
 description: Stripe NG Software Engineer 电面面试经验
 outline: deep
+createdDate: 2026-12-22
+lastUpdated: 2026-12-22
 ---
 # Stripe NG Software Engineer 电面面试经验
 
