@@ -3,7 +3,7 @@ title: 面经
 description: Airbnb 面试经验
 outline: deep
 createdDate: 2026-12-19
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-22
 ---
 # Airbnb 面试经验
 
