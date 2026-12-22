@@ -1,0 +1,43 @@
+{
+  "company": "amazon",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "匿名用户-WVUAT",
+    "link": "https://www.1point3acres.com/bbs/thread-1200313-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Development Engineer",
+    "level": "sde2",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "referral",
+    "referralDetails": "内推"
+  },
+  "candidate": {
+    "education": "master",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "rejected",
+    "rounds": [
+      { "roundType": "oa", "rate": null },
+      { "roundType": "oa", "rate": null },
+      { "roundType": "onsite", "rate": null },
+      { "roundType": "onsite", "rate": null },
+      { "roundType": "onsite", "rate": null }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-11", "content": "求问是哪个组，lz没有被面lld吗？\n最后一轮大概是什么思路呢 白版还是coding呢" },
+    { "id": 2, "role": "user", "date": "2026-12-13", "content": "这是美国 Amazon 的现场面试吗？是哪个组？" },
+    { "id": 3, "role": "user", "date": "2026-12-14", "content": "最后一轮 retry 那题，面试官有给具体的失败场景吗？" },
+    { "id": 4, "role": "user", "date": "2026-12-15", "content": "请问几个工作日收到的结果呢 已加米" }
+  ]
+}
