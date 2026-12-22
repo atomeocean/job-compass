@@ -1,5 +1,5 @@
 ---
-title: NG 面经
+title: NG Software Engineer 电面
 description: Stripe NG Software Engineer 电面面试经验
 outline: deep
 ---
