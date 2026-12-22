@@ -1,0 +1,38 @@
+{
+  "company": "google",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "匿名用户-SKPYB",
+    "link": "https://www.1point3acres.com/bbs/thread-1200225-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "new-grad",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "other",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "master",
+    "background": "应届毕业生",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "rejected",
+    "rounds": [
+      { "roundType": "onsite", "rate": 5 }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-18", "content": "RL之间不能穿的吧 譬如RL不能变成 LR 这种有条件的很可能是greedy" },
+    { "id": 2, "role": "user", "date": "2026-12-11", "content": "这题的最优解不是很直观。如果hiring committee 要求最优解那就无语了。" },
+    { "id": 3, "role": "user", "date": "2026-12-11", "content": "请问是compus career么，什么时候申请的" }
+  ]
+}
