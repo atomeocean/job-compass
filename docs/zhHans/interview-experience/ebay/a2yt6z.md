@@ -2,6 +2,8 @@
 title: Onsite过经
 description: eBay Software Engineer Onsite面试经验
 outline: deep
+createdDate: 2026-12-22
+lastUpdated: 2026-12-22
 ---
 # eBay Software Engineer Onsite面试经验
 
