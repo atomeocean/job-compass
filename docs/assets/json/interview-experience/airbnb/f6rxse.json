@@ -23,9 +23,10 @@
   },
   "interview": {
     "date": "",
-    "result": "rejected",
+    "result": "pending",
+    "resultNote": "作者自评估计未通过，截至 2026-12-17 仍未出结果",
     "rounds": [
-      { "roundType": "oa", "rate": 3 }
+      { "roundType": "oa", "rate": null }
     ]
   },
   "highlights": [],

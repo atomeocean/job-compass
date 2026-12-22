@@ -16,19 +16,19 @@ CodeSignal OA，90分钟，是4-level banking system （https://www.1point3acres
 
 基本上是常规的banking system，test可能不太一样，写完当前level才能解锁下一个level并且不能修改之前的level
 
-### level1 - basic workspace system
+### level 1 - basic workspace system
 
 createWorkspace, topUp, consume
 
-### level2 - top transactions
+### level 2 - top transactions
 
 每个workspace的transaction是produce+consume，按 transaction降序 ID 升序排序之后输出top N
 
-### level3 - transfer 和 accept transfer
+### level 3 - transfer 和 accept transfer
 
 24hr 之后如果target没有accept，退还credits
 
-### level4 - merge spaces 和 get credit at a timestamp
+### level 4 - merge spaces 和 get credit at a timestamp
 
 merge两个spaces，合并credits，处理取消的transactions，查询一个workspace指定 timestamp 的credit
 
