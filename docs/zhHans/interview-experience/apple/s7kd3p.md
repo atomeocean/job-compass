@@ -2,6 +2,8 @@
 title: Stripe SE 店面
 description: Stripe Software Engineer 技术电面面试经验
 outline: deep
+createdDate: 2026-12-23
+lastUpdated: 2026-12-23
 ---
 # Stripe Software Engineer 技术电面面试经验
 
