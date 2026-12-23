@@ -26,7 +26,7 @@
     "result": "rejected",
     "rounds": [
       { "roundType": "technical", "rate": null },
-      { "roundType": "onsite", "rate": null },
+      { "roundType": "technical", "rate": null },
       { "roundType": "technical", "rate": null },
       { "roundType": "technical", "rate": null },
       { "roundType": "technical", "rate": null },
@@ -36,5 +36,8 @@
     ]
   },
   "highlights": [],
-  "timeline": []
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-18", "content": "🍎是组招吧 可以试试其他组" }
+  ]
 }
