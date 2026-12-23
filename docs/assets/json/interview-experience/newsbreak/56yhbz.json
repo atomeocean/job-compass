@@ -18,7 +18,7 @@
   },
   "interview": { 
     "date": "2025-07-15", 
-    "result": "fail", 
+    "result": "rejected", 
     "rounds": [ 
       {
         "roundType": "technical", 
