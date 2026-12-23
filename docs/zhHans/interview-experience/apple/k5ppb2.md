@@ -3,7 +3,7 @@ title: Video Computer Vision 组应届机器学习工程师面经
 description: Apple Video Computer Vision 组应届机器学习工程师面经
 outline: deep
 createdDate: 2026-12-22
-lastUpdated: 2026-12-22
+lastUpdated: 2026-12-23
 ---
 # Apple Video Computer Vision 组应届机器学习工程师面经
 
