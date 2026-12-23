@@ -1,28 +1,28 @@
 {
-  "company": "newsbreak", 
+  "company": "newsbreak",
   "sourceType": "original",
-  "position": { 
-    "jobPostUrl": null, 
-    "title": "Software Engineer", 
-    "level": "mid-level", 
-    "jobType": "full-time" 
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "mid-level",
+    "jobType": "full-time"
   },
-  "applicationSource": {  
-    "channel": "direct-apply", 
+  "applicationSource": {
+    "channel": "direct-apply",
     "referralDetails": ""
   },
   "candidate": {
-    "education": "master", 
+    "education": "master",
     "background": "",
-    "yearsOfExperience": 3 
+    "yearsOfExperience": 3
   },
-  "interview": { 
-    "date": "2025-07-15", 
-    "result": "rejected", 
-    "rounds": [ 
+  "interview": {
+    "date": "2025-07-15",
+    "result": "rejected",
+    "rounds": [
       {
-        "roundType": "technical", 
-        "rate": 4 
+        "roundType": "technical",
+        "rate": 4
       }
     ]
   }
