@@ -2,7 +2,7 @@
 title: Talenteer USA
 outline: deep
 createdDate: 2024-11-20
-lastUpdated: 2026-12-22
+lastUpdated: 2026-12-23
 ---
 <script setup>
 import { ImageWrapper } from '@atomeocean/vitepress-components'
