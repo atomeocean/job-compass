@@ -25,14 +25,18 @@
     "date": "2026-12",
     "result": "rejected",
     "rounds": [
-      { "roundType": "onsite", "rate": 3 }
+      { "roundType": "system-design", "rate": null },
+      { "roundType": "behavioral", "rate": null },
+      { "roundType": "hiring-manager", "rate": null },
+      { "roundType": "coding", "rate": null },
+      { "roundType": "coding", "rate": null }
     ]
   },
   "highlights": [],
   "timeline": [
     { "date": "2026-11-18", "event": "Screening", "type": "interview" },
-    { "date": "2026-12-09", "event": "VO Day one", "type": "interview", "rounds": [1] },
-    { "date": "2026-12-11", "event": "VO Day two", "type": "interview", "rounds": [1] },
+    { "date": "2026-12-09", "event": "VO Day one", "type": "interview", "rounds": [1, 2, 3] },
+    { "date": "2026-12-11", "event": "VO Day two", "type": "interview", "rounds": [4, 5] },
     { "date": "2026-12-14", "event": "HR call reject", "type": "result" }
   ],
   "comments": [
