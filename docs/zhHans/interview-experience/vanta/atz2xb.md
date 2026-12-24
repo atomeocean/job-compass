@@ -1,5 +1,5 @@
 ---
-title: Vanta 5 轮面经
+title: Senior SDE Onsite 挂经
 description: Vanta Senior SDE 5轮 Onsite 面试经验
 outline: deep
 ---
@@ -31,7 +31,7 @@ Design system to measure
 - how to handle conflicts during PR review?
 - how to handle project with zero requirements?
 
-#### Round 3 HM projedct deep dive 60 min
+#### Round 3 HM project deep dive 60 min
 
 - 如何使用AI
 - 深入聊一个project
