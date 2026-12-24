@@ -1,0 +1,43 @@
+{
+  "company": "openai",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "匿名用户-JYJ4M",
+    "link": "https://www.1point3acres.com/bbs/thread-1200385-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "other",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "phd",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "other",
+    "rounds": [
+      { "roundType": "phone-screen", "rate": 4 }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-12 16:11", "content": "谢谢分享。他家现在电面可以用java答题吗" },
+    { "id": 2, "role": "author", "date": "2026-12-12 17:12", "replyTo": 1, "content": "可以的吧，面之前HR会问你用什么语言的。" },
+    { "id": 3, "role": "user", "date": "2026-12-12 18:11", "replyTo": 2, "content": "谢谢了" },
+    { "id": 4, "role": "user", "date": "2026-12-12 18:21", "content": "请问楼主面的是Backend？ 还是ML？ Research的" },
+    { "id": 5, "role": "author", "date": "2026-12-12 20:39", "replyTo": 4, "content": "算backend" },
+    { "id": 6, "role": "user", "date": "2026-12-12", "content": "扑克牌那题case多的话，时间够写完吗？" },
+    { "id": 7, "role": "author", "date": "2026-12-12 20:39", "replyTo": 6, "content": "熟的话应该可以，我不熟。。" },
+    { "id": 8, "role": "user", "date": "2026-12-13 20:08", "content": "顶一顶 poker那道题的是分part给吗？还是上来就给出了所有的test cases 你自己慢慢做" }
+  ]
+}
