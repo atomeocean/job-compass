@@ -2,6 +2,8 @@
 title: SE技术电面面经
 description: OpenAI Software Engineer 技术电面面试经验
 outline: deep
+createdDate: 2026-12-24
+lastUpdated: 2026-12-24
 ---
 # OpenAI Software Engineer 技术电面面试经验
 
