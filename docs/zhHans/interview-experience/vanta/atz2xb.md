@@ -2,6 +2,8 @@
 title: Senior SDE Onsite 挂经
 description: Vanta Senior SDE 5轮 Onsite 面试经验
 outline: deep
+createdDate: 2026-12-24
+lastUpdated: 2026-12-24
 ---
 # Vanta Senior SDE 5轮 Onsite面试经验
 
