@@ -28,6 +28,7 @@
     "validate:interview": "node scripts/validate_interview_json.ts"
   },
   "dependencies": {
+    "@atomeocean/vitepress-components": "^0.2.0",
     "@element-plus/icons-vue": "^2.3.2",
     "element-plus": "^2.14.8",
     "markdown-it": "^14.3.3",
