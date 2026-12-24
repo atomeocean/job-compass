@@ -13,7 +13,7 @@
     "jobType": "full-time"
   },
   "applicationSource": {
-    "channel": "other",
+    "channel": "",
     "referralDetails": ""
   },
   "candidate": {
@@ -23,7 +23,7 @@
   },
   "interview": {
     "date": "",
-    "result": "other",
+    "result": "unknown",
     "rounds": [
       { "roundType": "phone-screen", "rate": 4 }
     ]
