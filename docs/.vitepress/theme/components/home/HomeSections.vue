@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { Briefcase, Checked, Document, OfficeBuilding } from '@element-plus/icons-vue'
-import type { SiteStats } from '../../data/siteStats.data'
+import type { SiteStats } from '@ao-data/siteStats.data'
 
 const props = defineProps<{ stats: SiteStats }>()
 const { stats } = props

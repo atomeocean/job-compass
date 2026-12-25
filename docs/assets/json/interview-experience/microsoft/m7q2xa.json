@@ -1,0 +1,37 @@
+{
+  "company": "microsoft",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "fir925",
+    "link": "https://www.1point3acres.com/bbs/thread-1199027-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "experienced",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "recruiter",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "master",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "unknown",
+    "rounds": [
+      { "roundType": "oa", "rate": 3 }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-01 22:34:33", "content": "第一题这个变种还挺少见的" },
+    { "id": 2, "role": "author", "date": "2026-12-02 00:51:33", "replyTo": 1, "content": "确实，先把isPrime实现一下，再用DP，不难就是" }
+  ]
+}

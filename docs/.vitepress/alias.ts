@@ -10,5 +10,7 @@ export const alias = {
   '@ao-utils': resolve(__dirname, 'theme/utils'),
   '@ao-composables': resolve(__dirname, 'theme/composables'),
   '@ao-components': resolve(__dirname, 'theme/components'),
-  '@ao-constants': resolve(__dirname, 'theme/constants')
+  '@ao-constants': resolve(__dirname, 'theme/constants'),
+  '@ao-data': resolve(__dirname, 'theme/data'),
+  '@ao-assets': resolve(__dirname, '../assets')
 };

@@ -1,0 +1,63 @@
+{
+  "company": "vanta",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "匿名用户-HBY9N",
+    "link": "https://www.1point3acres.com/bbs/thread-1200506-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Development Engineer",
+    "level": "senior",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "recruiter",
+    "referralDetails": "猎头"
+  },
+  "candidate": {
+    "education": "master",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "2026-12",
+    "result": "rejected",
+    "rounds": [
+      { "roundType": "system-design", "rate": null },
+      { "roundType": "behavioral", "rate": null },
+      { "roundType": "hiring-manager", "rate": null },
+      { "roundType": "coding", "rate": null },
+      { "roundType": "coding", "rate": null }
+    ]
+  },
+  "highlights": [],
+  "timeline": [
+    { "date": "2026-11-18", "event": "Screening", "type": "interview" },
+    { "date": "2026-12-09", "event": "VO Day one", "type": "interview", "rounds": [1, 2, 3] },
+    { "date": "2026-12-11", "event": "VO Day two", "type": "interview", "rounds": [4, 5] },
+    { "date": "2026-12-14", "event": "HR call reject", "type": "result" }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "role": "user",
+      "date": "2026-12-14 15:25",
+      "content": "感谢分享"
+    },
+    {
+      "id": 2,
+      "role": "user",
+      "date": "2026-12-14 15:39",
+      "content": "感谢楼主分享，已加米\n\n请问楼主时间线，朋友ref了一周还没有收到HR回复"
+    },
+    {
+      "id": 3,
+      "role": "author",
+      "date": "2026-12-16 21:37",
+      "replyTo": 2,
+      "content": "好像是recruiter reachout的\n\n11/18 screening\n感恩节\n12/9 VO Day one\n12/11 VO Day two\n12/14 HR call reject\n\n挺快的不拖沓"
+    }
+  ]
+}

@@ -49,8 +49,7 @@ export function parseInterviewPath(relativePath: string): InterviewPathInfo | nu
 
 // Map all potential JSON files.
 // Note: import.meta.glob is lazy by default.
-// The path is relative to THIS file.
-const jsonModules = import.meta.glob('../../../assets/json/interview-experience/**/*.json');
+const jsonModules = import.meta.glob('/assets/json/interview-experience/**/*.json');
 
 /**
  * Retrieves interview JSON data based on the markdown file's relative path.
@@ -73,7 +72,7 @@ export async function getInterviewData(relativePath: string): Promise<InterviewD
         const pathSuffix = match[1]; // e.g., "google/12ab56"
 
         // 2. Construct the key expected by import.meta.glob
-        const key = `../../../assets/json/interview-experience/${pathSuffix}.json`;
+        const key = `/assets/json/interview-experience/${pathSuffix}.json`;
 
         // 3. Load the module
         const loader = jsonModules[key];

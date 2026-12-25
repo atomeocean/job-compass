@@ -219,13 +219,10 @@ values.
    the md and json paths mirror each other below `interview-experience/`. For a new company,
    create `<company>/index.md` modelled on `google/index.md` with `title` and `description`,
    keeping its `<script setup>` import and the `<CompanyInterviewList />` under the H1.
-4. **Update the landing page** `docs/zhHans/interview-experience/index.md`: in
-   `interviewItems`, bump the company's `articleCount` and set `lastUpdated` to today, or add a
-   row for a new company.
-5. **Generate the slug**: `LC_ALL=C tr -dc 'a-z0-9' </dev/urandom | head -c 6`; regenerate
+4. **Generate the slug**: `LC_ALL=C tr -dc 'a-z0-9' </dev/urandom | head -c 6`; regenerate
    until no `<slug>.md` / `<slug>.json` exists in the target md or json folder.
-6. **Write the JSON**, then **the markdown**.
-7. **Check** — done when all four pass:
+5. **Write the JSON**, then **the markdown**.
+6. **Check** — done when all four pass:
    - `npm run validate:interview -- <json path>` prints `✅`. It names each field with an
      illegal value; fix them and rerun.
    - `python3 scripts/check_verbatim.py <md path> <source file>`
@@ -233,11 +230,11 @@ values.
      source wording and rerun.
    - `grep -c '^---$' <md path>` prints `2`.
    - The md and json paths match below `interview-experience/`.
-8. **Offer the comments**: ask the user (AskUserQuestion) whether to add the post's comment
+7. **Offer the comments**: ask the user (AskUserQuestion) whether to add the post's comment
    thread now, saying whether comments were pasted. Yes → follow the `interview-comments`
    skill for this pair with the pasted comments (it asks for them when none were pasted).
    No → stop here; it can be run on its own later.
-9. **Report**: the two file paths, whether comments were added, fields left empty or `rate: null`, each detail left out of a
+8. **Report**: the two file paths, whether comments were added, fields left empty or `rate: null`, each detail left out of a
    fixed-value field (field, code written, the author's exact words) for a human to place, platform text removed,
    author-written filler flagged, whether the race / nationality disclaimer was added (and the
    phrases that triggered it), whether the post was translated from English, and the check

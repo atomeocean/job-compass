@@ -1,0 +1,40 @@
+{
+  "company": "stripe",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "匿名用户-LTBPX",
+    "link": "https://www.1point3acres.com/bbs/thread-1200386-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "direct-apply",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "master",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "rejected",
+    "rounds": [
+      { "roundType": "phone-screen", "rate": 3 }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    { "id": 1, "role": "user", "date": "2026-12-12 19:55", "content": "45分钟卡这么死，前两问慢了确实难追回来。" },
+    { "id": 2, "role": "user", "date": "2026-12-12 21:16", "content": "请问是什么时候收到oa的呀 投递后1周内吗 已加米" },
+    { "id": 3, "role": "author", "date": "2026-12-13 14:00", "replyTo": 2, "content": "差不多一周就收到了" },
+    { "id": 4, "role": "user", "date": "2026-12-13 14:04", "replyTo": 3, "content": "请问也是上上周投递的吗 已加米" },
+    { "id": 5, "role": "user", "date": "2026-12-18", "content": "方便把那道题再说详细一点吗？\n面试官是什么背景的？是年轻白人吗？" }
+  ]
+}
