@@ -1,8 +1,9 @@
 ---
 title: 目录概述
 description: 本页介绍当前目录下的所有Markdown文件及其简要说明。
-lastUpdated: 2026-07-10
+lastUpdated: 2026-12-26
 ---
+
 <script setup>
 const overviewItems = [
   {
@@ -296,6 +297,13 @@ const overviewItems = [
     "title": "Netflix",
     "description": "该文件主要介绍 Netflix 的相关内容。",
     "href": "./netflix/index.md",
+    "order": 0,
+    "kind": "folder"
+  },
+  {
+    "title": "OpenAI",
+    "description": "OpenAI招聘信息",
+    "href": "./openai/index.md",
     "order": 0,
     "kind": "folder"
   },
