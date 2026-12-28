@@ -124,7 +124,10 @@ during SSR and changes with the page on SPA navigation, but under `docs:dev` it 
 only when the Markdown file changes.
 
 `<DocTitleMeta />` is not written by hand either — a custom markdown-it plugin in
-[config.ts](../config.ts) appends it after every `h1` during render.
+[config.ts](../config.ts) appends it after every `h1` during render. It also shows
+`OriginalBadge` (from `@atomeocean/vitepress-components`) when the page's `sourceType` is
+`original`. 面经 get the value from their JSON; any other article writes it in its own
+frontmatter, and gets the badge without the 原创声明 card.
 
 ## Homepages (`/` and `/en/`)
 
