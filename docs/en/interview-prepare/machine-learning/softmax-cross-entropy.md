@@ -41,6 +41,19 @@ Work in log-probability space for the loss. Taking `log(softmax(logits))` can lo
 
 For logits `[1000, -1000]` and target class `1`, the shifted logits are `[0, -2000]`. The second probability may round to zero, but its log probability remains `-2000`, giving finite loss `2000` and gradient `[1, -1]`.
 
+## Interview exercise: find the missing factor of two
+
+Suppose the loss looks right, but every gradient is twice as large as expected. Use two examples with different correct classes so you can check both the target indices and the batch average by hand.
+
+| Logits | Target index | Probabilities | Per-example loss | Gradient of the mean loss for this row |
+| --- | --- | --- | --- | --- |
+| `[0, 0]` | 0 | `[1/2, 1/2]` | `log(2)` | `[-1/4, 1/4]` |
+| `[0, log(3)]` | 1 | `[1/4, 3/4]` | `log(4/3)` | `[1/8, -1/8]` |
+
+The batch loss is `(log(2) + log(4/3)) / 2`. For the second row, subtract one from the probability at index 1 to get `[1/4, -1/4]`. Dividing by the two examples gives the last cell in the table.
+
+Each gradient row sums to zero because adding a constant to all logits in one row leaves its loss unchanged. A missing division by the batch size also passes that check. Compare one entry with the table to catch the scaling error. A batch of size one would hide it.
+
 ## Python solution
 
 <<< ./solutions/softmax_cross_entropy.py

@@ -40,6 +40,21 @@ Thresholded metrics need only confusion counts. AUC needs the ordering of scores
 
 For labels `[0, 0, 1, 1]` with scores `[0.1, 0.4, 0.35, 0.8]`, the positive at `0.35` beats one negative, and the positive at `0.8` beats both. Three of four pairs win, so AUC is `0.75`. If every score is equal and both classes exist, every pair ties and AUC is `0.5`.
 
+## Interview exercise: what changes when two scores tie?
+
+Keep the labels `[0, 0, 1, 1]` from the example above. Raise the third score from `0.35` to `0.4`. The two middle examples now tie. Can a threshold include just the positive one?
+
+Predict positive when the score is **at least** the threshold.
+
+| Threshold | Predicted labels | TP | FP | FN | Precision | Recall | F1 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.5 | `[0, 0, 0, 1]` | 1 | 0 | 1 | 1 | 1/2 | 2/3 |
+| 0.4 | `[0, 1, 1, 1]` | 2 | 1 | 0 | 2/3 | 1 | 4/5 |
+
+Both tied examples cross the threshold together. On the ROC curve, the point moves from `(0, 1/2)` to `(1/2, 1)` in one step. Processing the positive first would invent a point with perfect recall and no false positives.
+
+For AUC, the positive at `0.4` wins one pair and ties one. The positive at `0.8` wins both. That gives `(1 + 0.5 + 2) / 4 = 0.875` without choosing a threshold. Swapping the two tied examples in the input must leave that result unchanged.
+
 ## Python solution
 
 <<< ./solutions/classification_metrics.py

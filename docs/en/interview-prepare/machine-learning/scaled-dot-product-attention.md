@@ -40,6 +40,19 @@ Each query chooses a probability distribution over the allowed keys, then uses t
 
 A causal self-attention mask is a lower-triangular boolean matrix: query position `i` may use key positions up to `i`. A one-dimensional key mask can instead hide padding positions from every query.
 
+## Interview exercise: which keys can a new query see?
+
+Suppose two tokens are already in the cache and you process two new tokens together. After appending their keys, the four key positions are `0, 1, 2, 3`. The two query rows refer to positions `2` and `3`. What goes wrong if the first row can see only key zero?
+
+Use zero queries so that all allowed keys get equal weight. Give the keys scalar values `[2, 4, 6, 20]`. Here `T` means allowed and `F` means hidden.
+
+| Query row | Token position | Keep mask | Weights | Output |
+| --- | --- | --- | --- | --- |
+| 0 | 2 | `[T, T, T, F]` | `[1/3, 1/3, 1/3, 0]` | `(2 + 4 + 6) / 3 = 4` |
+| 1 | 3 | `[T, T, T, T]` | `[1/4, 1/4, 1/4, 1/4]` | `(2 + 4 + 6 + 20) / 4 = 8` |
+
+A plain lower triangle of shape `(2, 4)` would give outputs `2` and `3`. It hides both new keys from both rows. For a contiguous prefix of `past` cached tokens, allow key `j` when `j <= past + i` for query row `i`. With padding or gaps, compare the actual token positions and exclude padding separately.
+
 ## Python solution
 
 <<< ./solutions/scaled_dot_product_attention.py
