@@ -68,7 +68,9 @@ JSON's `sourceType` — **the single source of truth**. `transformPageData` in
 [config.ts](../../.vitepress/config.ts) reads it at build time and copies it into the page's
 `frontmatter.sourceType` so components can use it during SSR; a `sourceType` hand-written in
 Markdown frontmatter is overwritten. The info card turns it into a 转载 / 原创分享 line,
-and `original` pages get a 原创声明 card appended through the `doc-footer-before` slot
+and `original` pages get a 原创 badge in the meta row under the title
+([DocTitleMeta.vue](../../.vitepress/theme/components/siteStatistic/DocTitleMeta.vue)) and a
+原创声明 card appended through the `doc-footer-before` slot
 ([OriginalStatement.vue](../../.vitepress/theme/components/OriginalStatement.vue)).
 
 | `sourceType` | Use when | Markdown must |
