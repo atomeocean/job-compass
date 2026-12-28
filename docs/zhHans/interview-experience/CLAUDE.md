@@ -137,8 +137,12 @@ with an illegal value fails CI. Older files are checked only for the fields alre
 - `company` matches the directory name (lowercase kebab-case).
 - `rounds[]` is the only shape. The early flat `interview.roundType` + `interview.rate` has been
   migrated out of every file; the component still tolerates it for now — do not write new ones.
-- `rate` is that round's **difficulty**, 1–5, or `null` when the source doesn't say (shown as
-  未提及难度).
+- **One entry per round the source describes**, in order. An onsite whose rounds are written out
+  separately is several entries (`coding`, `system-design`, `behavioral`…), not one `onsite`; the
+  info card counts the entries as 「N 轮」. Use a single `onsite` only when the source doesn't
+  break it down.
+- `rate` is that round's **difficulty**, 1–5: the author's own words about that round first, else
+  the post header's difficulty (see **Post header** below), else `null` (shown as 未提及难度).
 - `yearsOfExperience` is `null` when unknown; empty `level` / `jobType` / `date` / `result:
   "unknown"` are simply not shown.
 - `interview.date` is `YYYY-MM-DD`, `YYYY-MM` or `YYYY` — only as precise as the source.
@@ -232,7 +236,7 @@ schema, the types and the page labels all follow.
 | `applicationSource.channel` | `CHANNEL` | `""` | |
 | `candidate.education` | `EDUCATION` | `""` | the degree only; the major goes in `background` |
 | `interview.result` | `RESULT` | `unknown` | remarks go in `resultNote` |
-| `rounds[].roundType` | `ROUND_TYPE` | — | the kind of round, not its number: no `vo1` / `round-1`; a virtual onsite is `onsite` |
+| `rounds[].roundType` | `ROUND_TYPE` | — | the kind of round, not its number: no `vo1` / `round-1`; an onsite, virtual or not, that the source doesn't break down is `onsite` |
 | `timeline[].type` | `TIMELINE_TYPE` | omit | |
 | `comments[].role` | `COMMENT_ROLE` | — | |
 
@@ -247,6 +251,34 @@ still maps the legacy spellings to the right label.
 
 Leave a field as `""` (or `null` for `jobPostUrl`) when the source does not say — never invent
 a value, and never write a `"string"` placeholder.
+
+### Post header (帖头)
+
+A 一亩三分地 面经 opens with a line of tags the author picked, between the title and the text:
+
+```
+码农类General 硕士 全职@nexhealth - 猎头 - Onsite | 😃 Positive 😐 Average | Pass | 在职跳槽
+```
+
+It is part of the source. Its values go into the JSON **and are not repeated in the Markdown**, so
+a JSON value with no matching sentence in the article is normal, not invented.
+
+| Header | JSON | Code |
+|---|---|---|
+| 本科 / 硕士 / 博士 | `candidate.education` | `bachelor` / `master` / `phd` |
+| 全职 / 实习 | `position.jobType` | `full-time` / `internship` |
+| 网上海投 / 内推 / 猎头 / Other | `applicationSource.channel` | `direct-apply` / `referral` / `recruiter` / `other` |
+| Easy / Average / Hard / Hardest | `rounds[].rate` | `2` / `3` / `4` / `5` |
+| Pass / Fail / WaitList / Other | `interview.result` | `pass` / `rejected` / `waitlist` / `other` |
+| 在职跳槽 / 应届毕业生 / … | `candidate.background` | as written |
+
+- The difficulty covers the whole interview: give it to every round the author doesn't rate
+  separately in the text.
+- When the text is more specific than the header (「拿到 offer 了」), the text wins.
+- Positive / Neutral / Negative is how the interview felt, not its difficulty; the JSON has no
+  field for it.
+- Paste the header into the PR description as a line starting with `帖头：`, without the author's
+  name. Reviewers only see the PR, and `scripts/pr_review_prep.py` prints that line for them.
 
 ## Company `index.md`
 
