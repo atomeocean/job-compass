@@ -119,8 +119,12 @@ anonymize the original author, objective tone, no attacks on interviewers.
    Unknowns — never guess, and never write `"na"` or `"string"`: `""` for strings
    (`level`, `jobType`, `channel`, `education`, `date`, free text), `null` for `jobPostUrl`,
    `yearsOfExperience` and a round's `rate` (difficulty 1–5), and `"unknown"` for `result`.
+   A 一亩三分地 post header (帖头) fills several of these fields: map it with the **Post header**
+   table in `docs/zhHans/interview-experience/CLAUDE.md`, and put it in the PR description as
+   `帖头：<the header line, without the author's name>`.
    One `rounds` entry per round the source describes; `roundType` says what kind of round it
-   is, not which one (no `vo1` / `round-1`; a virtual onsite is `onsite`).
+   is, not which one (no `vo1` / `round-1`); use a single `onsite` only when the source
+   doesn't break the onsite down.
    **A fixed-value field holds the code and nothing else.** When the source adds detail to
    one (「CS 硕士」, 「通过 → Team Match」, 「组里同事内推」), write only the code and leave
    the detail out of the JSON — where it belongs, and in what wording, is a human call. List
