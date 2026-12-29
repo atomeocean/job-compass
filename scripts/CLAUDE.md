@@ -39,7 +39,7 @@ Called by workflows in [.github/workflows/](../.github/workflows/):
 | `generate_folder_overview.py` | `auto-generate-overview` (daily) | regenerates every `overview.md` |
 | `git-actions/add_created_date_to_md.py` | `update-frontmatter` (each PR) | injects `createdDate` into newly added `.md` |
 | `git-actions/add_last_updated_to_md.py` | `update-frontmatter` (each PR) | injects `lastUpdated` into changed `.md` |
-| `pull_visa_solution_company_json.py` | `pull-visa-solution-company-json` | rsyncs visa-solution-company JSON from the remote server |
+| `pull_visa_solution_company_json.py` | `pull-visa-solution-company-json` (daily) | rsyncs visa-solution-company JSON from the remote server |
 | `parse_pr_payload.py` | `sync-json-data-source` | turns a merged-PR payload into a record JSON |
 | `send_discord_push_notification.py` | `markdown_publish` | posts a push-event embed to Discord |
 | `validate_interview_json.ts` | `validate-json` (each PR) | checks newly added 面经 JSON against the Zod schema |
