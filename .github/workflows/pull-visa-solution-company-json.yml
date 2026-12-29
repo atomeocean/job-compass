@@ -5,8 +5,6 @@ name: Pull Visa Solution Company JSON
 
 on:
   schedule:
-    # Every 30 minutes
-    - cron: "*/30 * * * *"
     # 每天 UTC 14:17 一次；急需同步时用 workflow_dispatch 手动触发
     - cron: "17 14 * * *"
   workflow_dispatch:
@@ -34,11 +32,8 @@ jobs:
         with:
           python-version: '3.13'
 
-      - name: Install rsync
       - name: Ensure rsync
         run: |
-          sudo apt-get update
-          sudo apt-get install -y rsync
           command -v rsync >/dev/null || (sudo apt-get update && sudo apt-get install -y rsync)
 
       - name: Setup SSH key
