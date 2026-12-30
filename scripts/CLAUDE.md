@@ -43,6 +43,7 @@ Called by workflows in [.github/workflows/](../.github/workflows/):
 | `parse_pr_payload.py` | `sync-json-data-source` | turns a merged-PR payload into a record JSON |
 | `send_discord_push_notification.py` | `markdown_publish` | posts a push-event embed to Discord |
 | `validate_interview_json.ts` | `validate-json` (each PR) | checks newly added 面经 JSON against the Zod schema |
+| `check_frontmatter_dates.py` | `update-frontmatter` (each PR) | fails if any `createdDate` / `lastUpdated` is empty or not a real `YYYY-MM-DD` date |
 
 `validate_interview_json.ts` is TypeScript because it imports the schema the site's types come
 from ([interviewSchema.ts](../docs/.vitepress/theme/types/interviewSchema.ts)) — a Python copy

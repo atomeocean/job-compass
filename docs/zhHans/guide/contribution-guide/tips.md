@@ -26,20 +26,20 @@ authors:
 
 ## Frontmatter 填写规范
 
-每个 Markdown 文件顶部都需要填写 frontmatter，以下字段为必填或建议填写：
+每个 Markdown 文件顶部都需要 frontmatter，由你填写的字段如下：
 
 ```yaml
 ---
 title: 页面标题          # 必填，显示在侧边栏和浏览器标签
 description: 简短描述    # 建议填写，用于 SEO 和页面摘要
 outline: deep           # 建议加上，展示完整目录层级
-createdDate: YYYY-MM-DD # 必填，首次创建日期
-lastUpdated: YYYY-MM-DD # 必填，每次修改时更新为当天日期
 order: 1                # 可选，控制侧边栏排序，数字越小越靠前
 ---
 ```
 
-> 修改已有文件时，记得同步更新 `lastUpdated` 为当天日期。
+> createdDate（创建日期）和 lastUpdated（更新日期）不用填写，也不要留空字段：提交 PR 后 CI 会自动写入。文件里已有的日期请保留。
+>
+> 这里只指 Markdown 的 frontmatter。公司信息 JSON 里的 metadata.lastUpdated 仍需手动更新。
 
 ## 文件与文件夹命名
 
@@ -71,7 +71,7 @@ order: 1                # 可选，控制侧边栏排序，数字越小越靠前
 提交 PR 前，建议逐项确认：
 
 - [ ] 内容符合[社区规则](/guide/rules/)
-- [ ] frontmatter 中 `title`、`createdDate`、`lastUpdated` 均已填写
+- [ ] frontmatter 中 `title` 已填写，新文件没有手写 `createdDate`、`lastUpdated`
 - [ ] 文件和文件夹命名符合 kebab-case 规范
 - [ ] 新增文件夹已包含 `index.md`
 - [ ] 内部链接路径正确，不使用绝对路径

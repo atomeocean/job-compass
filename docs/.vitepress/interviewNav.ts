@@ -13,24 +13,26 @@ const COMPANY_INDEX = /^zhHans\/interview-experience\/([^/]+)\/index\.md$/
 /** 公司目录下不算面经的文件 */
 const NON_ARTICLE = new Set(['index', 'overview', 'CLAUDE'])
 
-/** frontmatter 里的单行字段，去掉两端引号；读不到时返回空字符串 */
+/**
+ * frontmatter 里的单行字段，去掉两端引号；读不到或为空时返回空字符串。
+ * 冒号后用 [ \t]* 而不是 \s*：\s 会匹配换行，字段为空时会读到下一行
+ */
 const readFrontmatterField = (file: string, key: string): string => {
   const block = readFileSync(file, 'utf-8').match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? ''
-  const value = block.match(new RegExp(`^${key}:\\s*(.+?)\\s*$`, 'm'))?.[1] ?? ''
+  const value = block.match(new RegExp(`^${key}:[ \\t]*(.*?)[ \\t]*$`, 'm'))?.[1] ?? ''
   return value.replace(/^(['"])(.*)\1$/, '$2')
 }
 
 /** frontmatter 里的单行 title；面经页和公司 index.md 都是这种写法 */
 export const readFrontmatterTitle = (file: string): string => readFrontmatterField(file, 'title')
 
-/** createdDate 的写法不统一（2026-6-9、{2025-11-22}），统一成 YYYY-MM-DD；认不出时返回空字符串 */
+/** 日期应为 YYYY-MM-DD，由 update-frontmatter workflow 保证；这里兜底 2026-6-9 这类写法，认不出时返回空字符串 */
 const normalizeDate = (raw: string): string => {
   const match = raw.match(/(\d{4})-(\d{1,2})-(\d{1,2})/)
   return match ? `${match[1]}-${match[2].padStart(2, '0')}-${match[3].padStart(2, '0')}` : ''
 }
 
-export const readCreatedDate = (file: string): string =>
-  normalizeDate(readFileSync(file, 'utf-8').match(/^createdDate:\s*(.+)$/m)?.[1] ?? '')
+export const readCreatedDate = (file: string): string => normalizeDate(readFrontmatterField(file, 'createdDate'))
 
 /** lastUpdated 由 update-frontmatter workflow 在每个 PR 写入，日期格式同 createdDate 一样先统一 */
 export const readLastUpdated = (file: string): string => normalizeDate(readFrontmatterField(file, 'lastUpdated'))
