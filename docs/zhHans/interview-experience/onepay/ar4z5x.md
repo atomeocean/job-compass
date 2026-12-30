@@ -9,6 +9,8 @@ outline: deep
 
 ## 面试详情
 
+- **Sponsor**（评论区补充，网友说法）：一開始说sponsor，面完幾輪之後又说不sponsor
+
 ### 第一轮：Karat Coding
 
 海投的一付，第一轮就是经典的karat面，基本上就是coding在karat的界面，steps by steps， 面试官有时候会给hint 总体来说非常简单。
