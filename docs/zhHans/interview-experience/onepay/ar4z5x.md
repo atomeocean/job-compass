@@ -2,6 +2,8 @@
 title: 一付系统面
 description: OnePay Software Engineer 技术电面面试经验
 outline: deep
+createdDate: 2026-12-30
+lastUpdated: 2026-12-30
 ---
 # OnePay Software Engineer 技术电面面试经验
 
