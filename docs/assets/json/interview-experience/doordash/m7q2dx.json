@@ -24,6 +24,7 @@
   "interview": {
     "date": "",
     "result": "pass",
+    "resultNote": "通过 → Team Match",
     "rounds": [
       { "roundType": "coding", "rate": 3 },
       { "roundType": "onsite", "rate": 3 }
