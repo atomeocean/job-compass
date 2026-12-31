@@ -7,6 +7,7 @@
 
 输出：
 - PR 基本信息、CI 检查结果、已有的 review 评论（避免重复提）
+- PR 描述里的「帖头：」行（原帖的学历、渠道、难度、结果等标签，正文里没有，用来核对 JSON）
 - 带新文件行号的精简 diff（去掉 "No newline at end of file" 噪音，自动生成文件只列文件名）
 - 面经 PR 的结构检查：md / json 配对、<InterviewDetail /> 位置、sourceType 与 <ReferenceSource> 是否一致、
   公司 index.md 是否齐全（栏目首页的公司列表构建时自动生成，不用检查）
@@ -44,6 +45,9 @@ PROMO_PATTERNS = [
     (re.compile(r"付费内推|内推费|代面|代考|代写|简历修改|求职中介|辅导|陪跑|训练营|付费课程|题库|上岸班"), "收费服务"),
     (re.compile(r"prachub|t\.me/|discord\.gg|telegram", re.I), "已知导流站 / 外部群"),
 ]
+
+# PR 描述里贴的原帖帖头，例如「帖头：码农类General 硕士 全职@x - 内推 - Onsite | 😐 Neutral 😐 Average | Pass | 在职跳槽」
+POST_HEADER = re.compile(r"^[ \t>*-]*帖头[ \t*]*[:：][ \t*]*(\S.*)$", re.M)
 
 GENERATED = re.compile(r"(^|/)overview\.md$|^docs/_")
 
@@ -255,6 +259,9 @@ def main() -> None:
     body = (meta.get("body") or "").strip()
     if body:
         print(f"- 描述：{body[:400]}")
+        # 描述只截前 400 字，帖头单独完整打印
+        for header in POST_HEADER.findall(body):
+            print(f"- 帖头：{header.strip()}")
 
     section("CI 检查")
     checks = run(["gh", "pr", "checks", pr], check=False).strip()

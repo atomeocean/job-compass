@@ -33,4 +33,5 @@ export const COMPANY_ALIASES: Record<string, readonly string[]> = {
   nomura: ['野村'],
   smbc: ['三井住友'],
   rednote: ['小红书'],
+  onepay: ['一付']
 }
