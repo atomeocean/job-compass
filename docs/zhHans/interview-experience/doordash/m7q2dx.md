@@ -2,6 +2,8 @@
 title: SE过经
 description: DoorDash Software Engineer Onsite面试经验
 outline: deep
+createdDate: 2026-12-31
+lastUpdated: 2026-12-31
 ---
 # DoorDash Software Engineer Onsite面试经验
 
