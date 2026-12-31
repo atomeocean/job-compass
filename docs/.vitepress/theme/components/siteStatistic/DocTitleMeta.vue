@@ -1,17 +1,18 @@
 <script setup lang="ts">
 import { countTransK, formatDate } from "@ao-utils/util";
 import { useData } from "vitepress";
+import { OriginalBadge } from "@atomeocean/vitepress-components";
 import { BUSUANZI_IDS, useBusuanziCounts } from "@ao-composables/useBusuanzi";
 
 const  { page, localeIndex } = useData()
 
 // vitepress-i18n 把中文的 localeIndex 映射成 'root'，其他语言为 'en' / 'es' / 'fr'
-const LABEL_MAP: Record<string, { created: string, updated: string, views: string }> = {
-  en: { created: 'Published', updated: 'Updated', views: 'Views' },
-  es: { created: 'Publicado', updated: 'Actualizado', views: 'Visitas' },
-  fr: { created: 'Publié', updated: 'Mis à jour', views: 'Vues' },
+const LABEL_MAP: Record<string, { created: string, updated: string, views: string, original: string }> = {
+  en: { created: 'Published', updated: 'Updated', views: 'Views', original: 'Original' },
+  es: { created: 'Publicado', updated: 'Actualizado', views: 'Visitas', original: 'Original' },
+  fr: { created: 'Publié', updated: 'Mis à jour', views: 'Vues', original: 'Contenu original' },
 }
-const LABELS = LABEL_MAP[localeIndex.value] ?? { created: '发表于', updated: '更新于', views: '阅读量' }
+const LABELS = LABEL_MAP[localeIndex.value] ?? { created: '发表于', updated: '更新于', views: '阅读量', original: '原创' }
 
 // 阅读量等 busuanzi 返回数字后才显示；服务无响应时不显示，而不是一直「加载中」
 const { counts, ready } = useBusuanziCounts(['pagePv'])
@@ -47,6 +48,7 @@ const lastUpdatedDate = lastUpdatedRaw ? toDay(lastUpdatedRaw) : createdDate
         <!-- 将浏览量千分位进行转换 -->
         <span>{{ LABELS.views }} {{ countTransK(counts.pagePv) }}</span>
       </div>
+      <OriginalBadge>{{ LABELS.original }}</OriginalBadge>
       <!-- busuanzi 往这里写数字，必须一直渲染，不能放进上面的 v-if -->
       <span :id="BUSUANZI_IDS.pagePv" style="display: none" />
     </div>
@@ -61,8 +63,9 @@ const lastUpdatedDate = lastUpdatedRaw ? toDay(lastUpdatedRaw) : createdDate
 
 .tags {
   display: flex;           /* 让子元素横向排列 */
+  flex-wrap: wrap;         /* 窄屏放不下时换行 */
   align-items: center;     /* 垂直居中对齐 */
-  gap: 20px;               /* 子元素之间间距 */
+  gap: 8px 20px;           /* 行距、子元素之间间距 */
 }
 
 .tags > div {

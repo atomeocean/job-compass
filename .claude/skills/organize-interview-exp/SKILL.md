@@ -194,16 +194,22 @@ values.
 
 - `highlights` and `timeline` are always `[]`: highlights are written by an editor by hand
   later, and timeline backfill is a separate pass (rules in interview-experience/CLAUDE.md).
-- `rounds`: one entry per interview stage (OA, phone screen, onsite loop). `roundType` says
-  what kind of round it is, not which one (no `vo1` / `round-1`; a virtual onsite is `onsite`).
+- `rounds`: one entry per round the source describes, in order. An onsite whose rounds are
+  written out separately is several entries (`coding`, `system-design`, `behavioral`…); use a
+  single `onsite` only when the source doesn't break it down. `roundType` says what kind of round
+  it is, not which one (no `vo1` / `round-1`).
+- **Read the post header** (帖头, e.g. `码农类General 硕士 全职@x - 内推 - Onsite | 😐 Neutral 😐 Average
+  | Pass | 在职跳槽`): it gives `education`, `jobType`, `channel`, `rate`, `result` and
+  `background`. Map it with the **Post header** table in interview-experience/CLAUDE.md.
 - **A fixed-value field holds the code and nothing else.** When the author adds detail to one
   (「CS 硕士」, 「通过 → Team Match」, 「组里同事内推」), write only the code and leave the detail
   out of the JSON — where it belongs, and in what wording, is a human call. List each one in the
   report (step 9).
 - `sourceType` is always `repost` here — the page cites the post with `<ReferenceSource>`, and
   `source` repeats its `site` / `author` / `link` exactly (the info card's 查看原帖 button).
-- `rate` is difficulty 1–5 from the author's own words (「中等」→ 3, 「不算高」→ 2). When the
-  author gives none, use `null` and say so in the report.
+- `rate` is difficulty 1–5: the author's own words about that round first (「中等」→ 3,
+  「不算高」→ 2), else the header's difficulty for every round. When neither gives one, use `null`
+  and say so in the report.
 - Unstated fields: `""` for strings, `null` for `jobPostUrl` and `yearsOfExperience`,
   `"unknown"` for `result`. Never `"na"` or `"string"`.
 - `interview.date` is the interview date; the post date belongs in `<ReferenceSource>`.
@@ -238,4 +244,5 @@ values.
    fixed-value field (field, code written, the author's exact words) for a human to place, platform text removed,
    author-written filler flagged, whether the race / nationality disclaimer was added (and the
    phrases that triggered it), whether the post was translated from English, and the check
-   results. Leave the changes uncommitted.
+   results. When the post has a header, end with the line to paste into the PR description:
+   `帖头：<the header line, without the author's name>`. Leave the changes uncommitted.
