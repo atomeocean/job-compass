@@ -2,7 +2,7 @@
 title: Mercury System, Inc.
 createdDate: 2024-11-19
 outline: deep
-lastUpdated: 2026-12-29
+lastUpdated: 2026-12-31
 ---
 <script setup>
 import { ImageWrapper } from '@atomeocean/vitepress-components'
