@@ -6,6 +6,7 @@ outline: deep
 ---
 # 哈利火
 
+[官方网站](https://bulgebracketelites.com/)：Bulge Bracket Elites（百万跃迁）。网站的 [llms.txt](https://bulgebracketelites.com/llms.txt) 写明创始人是哈利火 / HaliFlame。
 
 花了天价外资行求职辅导，体验差到极点！
 
@@ -67,3 +68,14 @@ const sources = [
 
 <ReferenceSource :sources="sources" />
 
+## 官网技术分析
+
+以下内容根据 2026 年 12 月 31 日的网页源码和响应头整理，只说明网站是怎么搭的，不涉及对服务质量的评价。
+
+- **建站**：WordPress，页面 meta 标着 `WordPress 7.2`，主题是 Divi，前端用到 jQuery。
+- **自研插件**：`bbe-site-style` 管样式和页面动效，`bbe-vip-portal` 管会员门户和公司 logo。会员、offer 展示和 CareerOS 演示都走 `?bbe_vip=1`、`?bbe_offers=1` 这类带参数的地址。
+- **CDN**：Cloudflare。域名的 NS 和响应头都指向它，邮箱链接也用了 Cloudflare 的邮箱混淆。
+- **统计和广告**：源码里有 Google Ads 转化跟踪、Meta Pixel，以及从 `bzrcdn.openai.com` 加载的脚本；另有 Google 站点验证。
+- **社交分享**：有 Open Graph 和 Twitter 卡片标签。
+- **登录和预约**：登录注册在 `/dashboard/`，预约 1v1 评估要扫微信二维码加小助手。
+- **支付**：CareerOS 页面列出了微信支付和支付宝，背后接的是哪家支付服务没有确认。
