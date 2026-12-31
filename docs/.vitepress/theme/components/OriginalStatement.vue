@@ -3,11 +3,14 @@
 import { computed } from 'vue'
 import { useData } from 'vitepress'
 import ReferenceSource from '@ao-components/ReferenceSource.vue'
+import { parseInterviewPath } from '@ao-utils/interviewData'
 
 const { page, frontmatter } = useData()
 
-// sourceType 来自面经 JSON，由 config.ts 的 transformPageData 在构建时写入 frontmatter
-const isOriginal = computed(() => frontmatter.value.sourceType === 'original')
+// sourceType 来自面经 JSON，由 config.ts 的 transformPageData 在构建时写入 frontmatter。
+// 声明写的是「亲身面试经历」，其他文章手写 sourceType: original 时只显示标题下的标签
+const isOriginal = computed(() =>
+  frontmatter.value.sourceType === 'original' && parseInterviewPath(page.value.relativePath) !== null)
 </script>
 
 <template>
