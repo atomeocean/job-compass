@@ -1,0 +1,42 @@
+{
+  "company": "onepay",
+  "sourceType": "repost",
+  "source": {
+    "site": "一亩三分地",
+    "author": "橙小夕",
+    "link": "https://www.1point3acres.com/bbs/thread-1200545-1-1.html"
+  },
+  "position": {
+    "jobPostUrl": null,
+    "title": "Software Engineer",
+    "level": "",
+    "jobType": "full-time"
+  },
+  "applicationSource": {
+    "channel": "direct-apply",
+    "referralDetails": ""
+  },
+  "candidate": {
+    "education": "master",
+    "background": "在职跳槽",
+    "yearsOfExperience": null
+  },
+  "interview": {
+    "date": "",
+    "result": "rejected",
+    "rounds": [
+      { "roundType": "coding", "rate": 1 },
+      { "roundType": "system-design", "rate": 4 }
+    ]
+  },
+  "highlights": [],
+  "timeline": [],
+  "comments": [
+    {
+      "id": 1,
+      "role": "user",
+      "date": "2026-12-16 21:37",
+      "content": "他們家的標準非常奇怪，一開始說sponsor，面完幾輪之後又說不sponsor，浪費時間"
+    }
+  ]
+}
