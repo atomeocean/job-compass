@@ -2,7 +2,7 @@
 title: 直招公司添加完整示例
 description: 以 Amazon 为例，演示从创建州文件夹到提交 PR 的完整添加流程
 outline: deep
-createdDate: 2026-05-05
+createdDate: 2025-03-19
 lastUpdated: 2026-12-31
 ---
 # 直招公司添加完整示例

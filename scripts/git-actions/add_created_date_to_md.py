@@ -15,7 +15,7 @@ SKIP_NAMES = {"CLAUDE.md", "AGENTS.md"}
 FRONTMATTER = re.compile(r"\A---[ \t]*\n(.*?)\n---[ \t]*(?:\n|\Z)", re.S)
 # 用 [ \t]* 而不是 \s*：\s 会匹配换行，空值时会读到下一行的字段
 CREATED_DATE = re.compile(r"^createdDate:[ \t]*(.*)$", re.M)
-DATE = re.compile(r"(?<!\d)(\d{4})-/. (\d{1,2})-/. (\d{1,2})(?!\d)")
+DATE = re.compile(r"(?<!\d)(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})(?!\d)")
 
 
 def run_git(*args: str) -> str:
@@ -42,9 +42,12 @@ def get_changed_md_files() -> list[tuple[str, bool]]:
     return files
 
 
-def get_first_commit_date(file_path: str) -> str:
-    """文件首次提交的日期；用作者日期 %as，rebase 合并不会改变它"""
-    dates = run_git("log", "--diff-filter=A", "--format=%as", "--", file_path).splitlines()
+def get_first_commit_date(file_path: str, is_new: bool) -> str:
+    """文件首次提交的日期；旧文件跟踪重命名，用作者日期 %as，rebase 合并不会改变它"""
+    follow = [] if is_new else ["--follow"]
+    dates = run_git(
+        "log", *follow, "--diff-filter=AR", "--format=%as", "--", file_path
+    ).splitlines()
     return dates[-1] if dates else run_git("log", "-1", "--format=%as")
 
 
@@ -58,21 +61,33 @@ def normalize_date(raw: str) -> str | None:
     except ValueError:
         return None
 
+def is_iso_date(value: str) -> bool:
+    """是否已经是真实存在的 YYYY-MM-DD 日期"""
+    if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value):
+        return False
+    try:
+        date.fromisoformat(value)
+        return True
+    except ValueError:
+        return False
 
 def ensure_created_date(content: str, file_path: str, is_new: bool) -> str:
     frontmatter = FRONTMATTER.match(content)
     if not frontmatter:
         if not is_new:
             return content
-        return f"---\ncreatedDate: {get_first_commit_date(file_path)}\n---\n\n{content}"
+        return f"---\ncreatedDate: {get_first_commit_date(file_path, is_new)}\n---\n\n{content}"
 
     block = frontmatter.group(1)
     field = CREATED_DATE.search(block)
     if field:
-        created = normalize_date(field.group(1)) or get_first_commit_date(file_path)
+        raw = field.group(1).strip()
+        if is_iso_date(raw):
+            return content
+        created = normalize_date(raw) or get_first_commit_date(file_path, is_new)
         new_block = block[:field.start()] + f"createdDate: {created}" + block[field.end():]
     elif is_new:
-        new_block = block.rstrip() + f"\ncreatedDate: {get_first_commit_date(file_path)}"
+        new_block = block.rstrip() + f"\ncreatedDate: {get_first_commit_date(file_path, is_new)}"
     else:
         return content
 

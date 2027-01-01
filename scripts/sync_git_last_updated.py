@@ -59,9 +59,10 @@ def update_frontmatter(file_path, last_updated):
             else:
                 # 如果已有 lastUpdated，就更新它
                 new_frontmatter = re.sub(
-                    r"lastUpdated:\s*.*",
+                    r"^lastUpdated:.*$",
                     f"lastUpdated: {last_updated}",
-                    frontmatter
+                    frontmatter,
+                    flags=re.M,
                 )
                 content = content.replace(match.group(0), f"---\n{new_frontmatter}\n---", 1)
     else:
