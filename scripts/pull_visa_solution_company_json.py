@@ -5,6 +5,7 @@
 下载visa_solution_company_json信息到本地Json目录下
 """
 
+import sys
 from scripts.utils.rsync_downloader import sync_remote_folder
 from scripts.utils.path_utils import get_project_root
 # 配置信息需要本地创建config.py文件
@@ -29,9 +30,9 @@ def fetch_visa_solution_company_json():
     return success
 
 
-def main():
-    fetch_visa_solution_company_json()
+def main() -> int:
+    return 0 if fetch_visa_solution_company_json() else 1
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
