@@ -34,6 +34,10 @@ jobs:
       - name: Add or Update lastUpdated
         run: python scripts/git-actions/add_last_updated_to_md.py
 
+      # 必须放在提交之前：先提交的话，失败会留在旧提交上，PR 最新提交看不到
+      - name: Check frontmatter dates
+        run: python scripts/check_frontmatter_dates.py
+
       # 提交修改
       - name: Commit changes
         run: |

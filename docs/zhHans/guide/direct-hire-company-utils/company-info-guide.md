@@ -2,7 +2,7 @@
 title: 直招公司信息文档指南
 description: 直招公司信息文档指南，提供如何查找、创建和填充直招公司信息的详细步骤。
 outline: deep
-lastUpdated: 2026-11-04
+lastUpdated: 2026-12-31
 createdDate: 2025-03-19
 adminNote: 以这篇为准
 ---
@@ -184,8 +184,6 @@ docs/zhHans/direct-hire-company/washington/seattle/amazon.md
 ---
 title: Amazon
 outline: deep
-createdDate: 2025-03-19
-lastUpdated: 2025-03-19
 ---
 
 # Amazon 亚马逊
